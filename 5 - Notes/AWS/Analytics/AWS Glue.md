@@ -2,13 +2,37 @@
 type: tool
 aliases: ["Amazon Glue", "Glue", "Glue Data Catalog", "Glue crawler"]
 domain: aws
+tags: ["aws", "pw-bigdata", "saa-c03"]
 status: ok
-title: "AWS Glue"
-tags: ["aws"]
+sources: ["sesja LLM, Claude Fable 5.2", "[[PW Projektowanie rozwiązań Big Data]]"]
+updated: 2026-12-18
 created: 2026-06-09
 ---
-
 # AWS Glue
+
+> [!summary] W jednym zdaniu
+> Serverless usługa AWS do integracji danych: uruchamia joby [[ETL]] na Sparku bez zarządzania klastrem i prowadzi centralny katalog metadanych (Glue Data Catalog).
+
+## Na egzamin PW
+**Czym jest.** Zestaw: Data Catalog, crawlery, joby ETL (Spark albo Python shell), wyzwalacze i workflow, narzędzia wizualne (Glue Studio, DataBrew).
+
+**Do czego służy.** Wsadowy ETL w jeziorze danych (np. konwersja JSON do Parquet), utrzymanie schematów tabel dla Atheny, EMR i Redshift Spectrum, proste potoki bez własnego klastra.
+
+**Jak działa.**
+- **Crawler** przegląda dane w S3, wykrywa schemat i zapisuje tabele w **Data Catalog** ([[Data catalog]]).
+- **Job** to skrypt PySpark uruchamiany na zasobach przydzielanych na czas wykonania; płaci się za czas pracy (jednostki DPU). Glue dodaje do Sparka `DynamicFrame` i `GlueContext`.
+- **Bookmarki** pamiętają, co już przetworzono, więc kolejne uruchomienie bierze tylko nowe dane.
+- Joby uruchamia harmonogram, zdarzenie albo workflow.
+
+**Kiedy nie.** Pełna kontrola nad wersją i konfiguracją Sparka, bardzo długie lub strojone obliczenia: [[Amazon EMR]]. Orkiestracja wielu systemów: [[Apache Airflow]].
+
+**Z labu.** [[Skonwertuj JSON do Parquet w AWS Glue]].
+
+**Porównanie ze Sparkiem:** [[Apache Spark#Spark vs AWS Glue]].
+
+Pytania: czym jest, do czego służy i jak działa AWS Glue; porównaj Apache Spark i AWS Glue.
+
+## Szczegóły (notatki do SAA-C03)
 
 >[!Definition]
 >- Glue → **serverless batch [[ETL]] service + [[Data catalog|Data Catalog]]**

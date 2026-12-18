@@ -1,14 +1,36 @@
 ---
 type: tool
-aliases: ["Lambda", "funkcja Lambda", "FaaS"]
+aliases: ["Lambda", "funkcja Lambda", "FaaS", "FaaS w AWS"]
 domain: aws
+tags: ["aws", "pw-bigdata", "saa-c03"]
 status: ok
-title: "AWS Lambda"
-tags: ["aws"]
+sources: ["sesja LLM, Claude Fable 5.2", "[[PW Projektowanie rozwiązań Big Data]]"]
+updated: 2026-12-18
 created: 2026-06-09
 ---
-
 # AWS Lambda
+
+> [!summary] W jednym zdaniu
+> Usługa FaaS: uruchamia kod funkcji w odpowiedzi na zdarzenie, bez serwera do utrzymania, ze skalowaniem automatycznym i opłatą za wywołania i czas wykonania.
+
+## Na egzamin PW
+**Czym jest.** Funkcja jako usługa ([[Cloud service models]]). Piszesz funkcję obsługi `handler(event, context)`, wskazujesz wyzwalacz i rolę IAM.
+
+**Do czego służy.** Reakcja na zdarzenia (plik w S3, rekord w Kinesis, komunikat w SQS, żądanie HTTP przez API Gateway, harmonogram), lekkie transformacje i ETL, klejenie usług.
+
+**Jak działa.**
+- Zdarzenie trafia do usługi, która przygotowuje środowisko wykonania (zimny start) albo używa istniejącego, i wywołuje funkcję.
+- Każde równoległe zdarzenie dostaje własne środowisko, więc skalowanie jest automatyczne, od zera.
+- Funkcja jest bezstanowa. Limity: czas wykonania do 15 minut, pamięć do około 10 GB.
+- Dla strumieni (Kinesis, DynamoDB Streams) usługa sama pobiera rekordy paczkami i przekazuje je funkcji.
+
+**Kiedy nie.** Długie obliczenia, duże dane w pamięci, stałe wysokie obciążenie (taniej wyjdzie kontener albo EMR).
+
+**Z labu.** Funkcja `reviewProducer` (Python 3.12, 512 MB, timeout 5 min) czytała plik z S3 i wysyłała rekordy do Kinesis.
+
+Pytanie: czym jest, do czego służy i jak działa AWS Lambda.
+
+## Szczegóły (notatki do SAA-C03)
 
 >[!Definition]
 >- Lambda → **serverless compute (run code without servers)**

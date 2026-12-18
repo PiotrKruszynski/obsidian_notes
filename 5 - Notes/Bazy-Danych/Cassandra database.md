@@ -1,12 +1,52 @@
 ---
 type: tool
-aliases: ["Cassandra", "Apache Cassandra"]
+aliases: ["Cassandra", "Apache Cassandra", "CQL", "SSTable", "MemTable", "gossip", "hinted handoff", "tunable consistency"]
 domain: bazy-danych
+tags: ["databases", "pw-bigdata", "rozmowa-de"]
 status: ok
-title: "Cassandra database"
-tags: ["databases"]
+sources: ["[[PW Wprowadzenie do baz NoSQL]]"]
+updated: 2026-12-18
 created: 2026-06-09
 ---
+# Cassandra database
+
+> [!summary] W jednym zdaniu
+> Rozproszona baza NoSQL typu wide-column bez węzła głównego: wszystkie węzły są równorzędne, dane są automatycznie partycjonowane i replikowane w pierścieniu, a zapis jest bardzo szybki i dostępny nawet przy awarii części węzłów.
+
+## Czym jest
+- "Cassandra = Bigtable + Dynamo": model danych z Google Bigtable, architektura rozproszona z Amazon Dynamo. Powstała w Facebooku, dziś projekt Apache.
+- Zdecentralizowana, bez pojedynczego punktu awarii, z liniowym skalowaniem przepustowości. Obsługuje wiele centrów danych.
+
+## Do czego służy
+- Bardzo szybki zapis w czasie rzeczywistym, wysoka dostępność, replikacja między centrami danych.
+- Przykłady: dane z sensorów i IoT, wiadomości i powiadomienia, systemy rekomendacji, wykrywanie oszustw, listy i kolekcje (Netflix, Spotify, eBay, ING).
+- Baza relacyjna jest lepsza, gdy potrzebne są transakcje ACID, złączenia i zapytania ad hoc.
+
+## Jak działa
+- **Klaster:** węzły połączone peer-to-peer tworzą pierścień tokenów. Każdy węzeł może przyjąć zapis i odczyt (koordynator).
+- **Partycjonowanie:** token to wynik funkcji skrótu z klucza partycjonującego i wskazuje węzeł. Wirtualne węzły (vnodes) wyrównują rozkład.
+- **Replikacja:** replication factor ustawiany dla keyspace, osobno dla centrów danych. Snitch mówi, w którym centrum i szafie stoi węzeł.
+- **Gossip:** protokół, którym węzły wymieniają informacje o stanie klastra.
+- **Regulowana spójność:** poziom spójności wybiera się dla zapytania (ONE, QUORUM, ALL, LOCAL_QUORUM). Reguła R + W > N daje silną spójność.
+- **Zapis:** CommitLog (plik tylko do dopisywania), MemTable w pamięci, flush do niemodyfikowalnych SSTable na dysku, kompaktowanie scala SSTable.
+- **Awaria repliki przy zapisie:** koordynator zapisuje hint i dosyła dane później (hinted handoff).
+- **Odczyt:** MemTable, cache, filtr Blooma i indeksy wskazują SSTable. Read repair wyrównuje repliki, a pełną synchronizację robi `nodetool repair`.
+- **Usuwanie:** znacznik tombstone, fizyczne usunięcie po `gc_grace_seconds` (domyślnie 10 dni).
+
+## Model danych
+- Keyspace (odpowiednik bazy), tabela, partycja, wiersz, kolumna. Komórka ma nazwę, wartość, czas modyfikacji i TTL.
+- Klucz główny = klucz partycjonujący (na którym węźle) + kolumny sortujące (kolejność w partycji).
+- Model projektuje się pod zapytania, nie pod encje: denormalizacja, idealnie jedna partycja na zapytanie. Skan tabeli (`ALLOW FILTERING`) to antywzorzec. Partycje powinny być równe i ograniczonej wielkości.
+- Język CQL przypomina SQL, ale nie ma złączeń.
+
+## Na egzaminie
+- Czym jest, do czego służy i jak działa Apache Cassandra?
+- Porównanie z MongoDB: [[NoSQL#Cassandra vs MongoDB]]. SQL vs NoSQL: [[NoSQL#SQL vs NoSQL]].
+
+## Źródła
+- [[PW Wprowadzenie do baz NoSQL]] (Cassandra: 02 - BigData i Cassandra, 05 i 06 - model danych, 08 - Architektura, 10 - Modelowanie)
+
+## Wcześniejsze notatki (szczegóły architektury)
 
 main:  #database #nosql #distributed #cassandra
 

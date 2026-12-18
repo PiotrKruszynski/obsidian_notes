@@ -3,24 +3,37 @@ type: concept
 aliases: ["Apache Parquet", "format kolumnowy", "columnar format", "columnar storage", "formaty kolumnowe"]
 domain: data-engineering
 tags: ["pw-bigdata", "rozmowa-de"]
-status: seed
-sources: ["sesja LLM, Claude Fable 5.2"]
+status: ok
+sources: ["sesja LLM, Claude Fable 5.2", "[[PW Projektowanie rozwiązań Big Data]]", "[[2026-04-19 big data]]"]
 moje_slowami: false
 updated: 2026-12-18
 ---
 # Parquet
 
 > [!summary] W jednym zdaniu
-> Kolumnowy format plików: wartości jednej kolumny leżą obok siebie, więc zapytanie analityczne czyta tylko potrzebne kolumny, a dane dobrze się kompresują.
+> Otwarty, binarny, kolumnowy format plików: wartości jednej kolumny leżą obok siebie, więc zapytanie analityczne czyta tylko potrzebne kolumny, a dane dobrze się kompresują.
 
 ## Moimi słowami
 <!-- pisze tylko Piotr; agent tej sekcji nie wypełnia ani nie poprawia -->
 
-## Powiązane
-- [[OLTP vs OLAP]] - zapis wierszowy a kolumnowy
-- [[Amazon Athena]] - płacisz za przeskanowane dane, więc Parquet i partycjonowanie obniżają koszt
-- [[Open table formats]] - formaty tabel budowane na plikach Parquet
+## Jak to działa
+- Plik dzieli się na grupy wierszy, a w nich na kolumny. Schemat i statystyki (minimum, maksimum) są zapisane w pliku.
+- Silnik czyta tylko wskazane kolumny i pomija fragmenty, które na pewno nie spełniają filtra.
+- Podobne wartości obok siebie kompresują się dużo lepiej niż rekordy tekstowe.
+- Dane partycjonuje się katalogami, np. po dacie. W labie z zajęć kluczem partycji była kolumna `review_date`.
 
-## Do uzupełnienia przy ingest
-- [[2026-04-19 big data]] - formaty kolumnowe w rozwiązaniach analitycznych, koszt zapytań w Athenie
-- DDIA, dzień 5 (`2 - Source Materials/DDIA - Poranna lektura`)
+## Dlaczego to obniża koszt
+[[Amazon Athena]] liczy opłatę za przeskanowane dane. Kompresja, format kolumnowy i filtr po kolumnie partycjonującej potrafią obniżyć koszt zapytania nawet o 90%.
+
+## Kiedy nie
+Zapis pojedynczych zdarzeń w strumieniu (lepszy Avro) i dane, które człowiek ma czytać w edytorze (CSV, JSON).
+
+## Porównania
+Wszystkie pary z egzaminu (JSON, XML, CSV kontra Parquet, ORC, Avro): [[Data file formats]]. Zapis wierszowy kontra kolumnowy: [[OLTP vs OLAP]].
+
+## Recepty
+- [[Skonwertuj JSON do Parquet w AWS Glue]]
+
+## Źródła
+- [[PW Projektowanie rozwiązań Big Data]], [[2026-04-19 big data]]
+- budowa pliku (grupy wierszy, statystyki): sesja LLM, Claude Fable 5.2

@@ -2,11 +2,36 @@
 type: tool
 aliases: ["Athena", "AWS Athena"]
 domain: aws
+tags: ["aws", "big-data", "pw-bigdata", "saa-c03"]
 status: ok
-title: "Amazon Athena"
-tags: ["aws", "big-data"]
+sources: ["sesja LLM, Claude Fable 5.2", "[[PW Projektowanie rozwiązań Big Data]]"]
+updated: 2026-12-18
 created: 2026-06-09
 ---
+# Amazon Athena
+
+> [!summary] W jednym zdaniu
+> Serverless usługa AWS do interaktywnych zapytań SQL bezpośrednio na plikach w S3: nie ma klastra, płaci się za przeskanowane dane.
+
+## Na egzamin PW
+**Czym jest.** Silnik zapytań oparty na Trino i Presto ([[Trino]]), udostępniony jako usługa. Dane zostają w [[Amazon S3]], a opisy tabel w Glue Data Catalog ([[Data catalog]]).
+
+**Do czego służy.** Analiza ad hoc danych w jeziorze danych, analiza logów, sprawdzanie jakości danych, źródło dla BI (QuickSight).
+
+**Jak działa.**
+- Definiujesz tabelę zewnętrzną (DDL w stylu Hive) wskazującą lokalizację w S3 i format plików: schemat jest nakładany przy odczycie ([[Schema-on-write vs Schema-on-read]]).
+- Zapytanie SQL jest rozdzielane na wiele węzłów, które równolegle czytają pliki z S3. Wynik trafia do wskazanego bucketu.
+- Opłata zależy od ilości przeskanowanych danych (na zajęciach: 5 USD za TB). Koszt i czas obniżają [[Parquet]] lub ORC, kompresja i partycjonowanie z filtrem po kolumnie partycji.
+
+**Kiedy nie.** Transakcje i częste aktualizacje pojedynczych rekordów; ciężkie, długie transformacje (lepszy Spark na EMR albo Glue).
+
+**Z labu.** [[Utwórz tabelę w Athenie na danych Parquet]].
+
+**Porównanie z Hive:** [[Apache Hive#Hive vs AWS Athena]].
+
+Pytania: czym jest, do czego służy i jak działa AWS Athena; porównaj Apache Hive i AWS Athena.
+
+## Szczegóły (notatki do SAA-C03)
 
 >[!Definition]
 >- Athena → **serverless query engine (SQL on S3)**

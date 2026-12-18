@@ -120,13 +120,17 @@ def collect():
                     "type": scalar(data, "type") or "?", "status": scalar(data, "status"),
                     "aliases": [a for a in data.get("aliases", []) if isinstance(a, str)] if isinstance(data.get("aliases"), list) else [],
                     "tags": data.get("tags", []) if isinstance(data.get("tags"), list) else [],
-                    "raw": scalar(data, "raw"), "summary": text,
+                    "raw": data.get("raw", "") if isinstance(data.get("raw"), (str, list)) else "", "summary": text,
                 })
     return notes
 
 
 def pending_sources(notes):
-    done = {nfc(re.sub(r"[\[\]]", "", n["raw"])).lower() for n in notes if n["type"] == "source" and n["raw"]}
+    done = set()
+    for n in notes:
+        if n["type"] == "source" and n["raw"]:
+            for raw in ([n["raw"]] if isinstance(n["raw"], str) else n["raw"]):
+                done.add(nfc(re.sub(r"[\[\]]", "", str(raw))).lower())
     out = []
     for raw_dir in RAW_DIRS:
         folder = VAULT / raw_dir

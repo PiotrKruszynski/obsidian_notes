@@ -1,12 +1,38 @@
 ---
 type: tool
-aliases: ["Kinesis", "KDS", "Amazon Kinesis"]
+aliases: ["Kinesis", "KDS", "Amazon Kinesis", "AWS Kinesis", "shard", "Kinesis Data Analytics", "Managed Service for Apache Flink"]
 domain: aws
+tags: ["aws", "pw-bigdata", "saa-c03"]
 status: ok
-title: "Kinesis Data Streams"
-tags: ["aws"]
+sources: ["sesja LLM, Claude Fable 5.2", "[[PW Projektowanie rozwiązań Big Data]]"]
+updated: 2026-12-18
 created: 2026-06-09
 ---
+# Kinesis Data Streams
+
+> [!summary] W jednym zdaniu
+> Zarządzana usługa AWS do zbierania i trwałego przechowywania strumieni zdarzeń w czasie rzeczywistym: strumień dzieli się na shardy, a wielu odbiorców czyta z niego niezależnie.
+
+## Na egzamin PW
+**Czym jest.** Amazon Kinesis to rodzina usług strumieniowych: Kinesis Data Streams (transport i przechowywanie), Amazon Data Firehose (dostarczanie do S3, Redshift i innych celów), Managed Service for Apache Flink (przetwarzanie, dawniej Kinesis Data Analytics) i Kinesis Video Streams.
+
+**Do czego służy.** Zbieranie logów, zdarzeń z aplikacji, danych IoT i kliknięć; wejście dla analityki i detekcji anomalii w czasie rzeczywistym; rozdzielenie producentów od odbiorców.
+
+**Jak działa (architektura).**
+- **Strumień** składa się z **shardów**. Rekord ma klucz partycjonowania, numer sekwencyjny i dane. Hash klucza wybiera shard, więc rekordy z tym samym kluczem zachowują kolejność.
+- **Przepustowość sharda:** zapis 1 MB/s lub 1000 rekordów/s, odczyt 2 MB/s. Skaluje się liczbą shardów (tryb provisioned) albo automatycznie (on-demand).
+- **Retencja:** domyślnie 24 h, maksymalnie 365 dni. Dane są replikowane w trzech strefach dostępności.
+- **Producenci:** SDK (`put_record`), biblioteka KPL, agent. **Odbiorcy:** aplikacje KCL (postęp zapisują w DynamoDB), [[AWS Lambda]], Firehose, Flink.
+
+**Atrybuty jakości.** Skalowanie horyzontalne przez shardy, wysoka dostępność i replikacja w trzech strefach, niskie opóźnienia (poniżej sekundy), możliwość ponownego odczytu w granicach retencji.
+
+**Z labu.** Strumienie `reviews` i `suspicious_activity`, producent w Lambdzie, okna przesuwne we Flinku: [[Zbuduj strumień Kinesis, Lambda i Managed Flink]].
+
+**Porównanie z Kafką:** [[Apache Kafka#Kafka vs AWS Kinesis]].
+
+Pytania: czym jest, do czego służy i jak działa AWS Kinesis; omów architekturę i podstawowe cechy platformy Amazon Kinesis; porównaj Apache Kafka i AWS Kinesis.
+
+## Szczegóły (notatki do SAA-C03)
 
 >[!Definition]
 >- KDS → **real-time streaming platform (ordered, replay able event log)**

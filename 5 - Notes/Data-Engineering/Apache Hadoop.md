@@ -1,12 +1,69 @@
 ---
 type: tool
-aliases: ["Hadoop"]
+aliases: ["Hadoop", "ekosystem Hadoop", "Hadoop vs RDBMS"]
 domain: data-engineering
-status: ok
-title: "Apache Hadoop"
 tags: ["pw-bigdata"]
+status: ok
+sources: ["[[PW HBD Apache Hadoop 1]]", "[[PW Wprowadzenie do technologii Big Data]]", "sesja LLM, Claude Fable 5.2"]
+updated: 2026-12-18
 created: 2026-06-09
 ---
+# Apache Hadoop
+
+> [!summary] W jednym zdaniu
+> Otwarty framework do rozproszonego składowania ([[HDFS]]) i wsadowego przetwarzania ([[MapReduce]] na [[YARN]]) dużych zbiorów danych na klastrze zwykłych serwerów.
+
+## Czym jest
+- Projekt open source w Javie. Doug Cutting zaimplementował w nim idee z publikacji Google: Google File System (2003) i MapReduce (2004). Wyodrębniony z projektu Nutch w 2006, projekt najwyższego poziomu Apache od 2008.
+- Cztery części: biblioteki bazowe, [[HDFS]], [[YARN]], [[MapReduce]].
+- Nazwa bywa synonimem całej rodziny narzędzi: [[Apache Hive]], [[Apache HBase]], Pig, Oozie, Sqoop, Flume, [[Apache Spark]], [[Apache Kafka]], [[Apache NiFi]].
+- Dystrybucje (Cloudera CDH, Hortonworks HDP, MapR) pilnują zgodności wersji i dają narzędzia do zarządzania klastrem. Ceną jest uzależnienie od dostawcy.
+
+## Do czego służy
+- Składowanie i wsadowe przetwarzanie bardzo dużych, głównie nieustrukturyzowanych danych (mało dużych plików).
+- Podstawa data lake drugiej generacji ([[Data Lake]]).
+- Skaluje się liniowo na zwykłych serwerach, a awarie obsługuje oprogramowanie, nie sprzęt.
+
+## Jak działa
+- **Składowanie:** [[HDFS]] dzieli plik na bloki 128 MB i replikuje je na węzłach DataNode. Metadane trzyma NameNode.
+- **Zasoby:** [[YARN]] przydziela aplikacjom kontenery (CPU, RAM) na węzłach klastra.
+- **Obliczenia:** [[MapReduce]] wysyła kod do danych (data locality): map, potem shuffle i sort, potem reduce. Każdy krok zapisuje wynik na dysk.
+- **Awaria:** zadanie z utraconego węzła jest wznawiane na innym, a brakujące repliki bloków są odtwarzane.
+
+## Kiedy nie
+- Przetwarzanie w czasie rzeczywistym (Hadoop jest wsadowy).
+- Zamiennik relacyjnej bazy albo hurtowni.
+- Małe dane: 40-80% jobów MapReduce u klientów Cloudery miało wejście do 1 GB, a wtedy jeden węzeł bywa szybszy.
+- Dużo małych plików.
+- Brak wbudowanych zabezpieczeń, trzeba integrować systemy zewnętrzne.
+
+## Porównania
+### Hadoop vs relacyjne bazy danych
+| | Hadoop | Relacyjna baza danych |
+|---|---|---|
+| Dane | dowolne pliki, schemat przy odczycie | ustrukturyzowane, schemat przy zapisie |
+| Skalowanie | horyzontalne, tani sprzęt | głównie wertykalne |
+| Praca | wsadowa, na całych zbiorach | transakcje na pojedynczych rekordach, indeksy |
+| Opóźnienie | minuty i godziny | milisekundy |
+| Transakcje | brak ACID | ACID |
+| Zapis | raz zapisz, wiele razy czytaj | odczyt i modyfikacja rekordów |
+| Dostęp | Java i MapReduce, SQL przez [[Apache Hive]] | SQL |
+
+Wniosek z wykładu: Hadoop nie zastępuje bazy relacyjnej ani hurtowni, choć bywa używany w BI. Zobacz też [[OLTP vs OLAP]].
+
+### Hadoop vs Spark
+Tabela w [[Apache Spark#Spark vs Hadoop MapReduce]].
+
+## Na egzaminie
+- Czym jest, do czego służy i jak działa Apache Hadoop?
+- Porównaj Apache Hadoop i relacyjne bazy danych.
+- Porównaj Apache Spark i Apache Hadoop.
+
+## Źródła
+- [[PW HBD Apache Hadoop 1]] (prezentacje 01-05), [[PW Wprowadzenie do technologii Big Data]]
+- wiersze tabeli porównawczej o opóźnieniach i transakcjach: sesja LLM, Claude Fable 5.2
+
+## Wcześniejsze notatki
 
 >[! Definition ]
 >**Hadoop** = **batch processing** + **distributed storage** [[HDFS]]

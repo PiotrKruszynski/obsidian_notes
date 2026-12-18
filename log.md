@@ -14,3 +14,12 @@ Dziennik operacji agenta. Tylko dopisywanie, najnowsze wpisy na dole. Nagłówek
 - Mapa `00 Mapa Data Engineering` i jej wiersz w MASTER MOC. Pierwsze wzmianki nowych pojęć podlinkowane w 15 notatkach, 4 martwe linki przepięte na istniejące notatki.
 - Nowe pliki: `AGENTS.md` (nowy schemat), `CLAUDE.md`, `JAK-UZYWAC.md`, szablony Concept, Tool, Recipe, Source, Map, Card, `tools/build_index.py`, `tools/lint.py`, `index.md`, foldery talii w `3 - Fiszki`.
 - Lint po migracji: 33 martwe linki (luki w starych notatkach), 89 sierot, 111 notatek seed, 24 notatki bez aliasów, 0 braków we frontmatter.
+
+## [2026-12-18] ingest | materiały PW Big Data (~/projects/big-data-pw) i zrzuty z zajęć
+- Źródła: 50 prezentacji PDF, skrypty labów, archiwa z ćwiczeniami i lista pytań egzaminu końcowego. Pliki zostają w `~/projects/big-data-pw`, w vaulcie są ich streszczenia: 12 stron `type: source` w `5 - Notes/Źródła-streszczenia/`.
+- Nowe notatki (55): narzędzia (Hive, HBase, NiFi, Airflow, Kubernetes, SageMaker, TensorFlow), pojęcia architektury (Batch vs stream processing, Lambda vs Kappa, Data Mesh, Data platform, Quality attributes, Data file formats, Block vs file vs object storage, Cloud service models, Change Data Capture, Infrastructure as Code), 12 notatek ML, 2 notatki z pytaniami problemowymi, 11 recept, mapa egzaminu.
+- Przebudowane (32): Hadoop, HDFS, YARN, MapReduce, Spark, Kafka, Big Data, Data Lake, Data warehouse, OLTP vs OLAP, lakehouse, formaty tabel, Parquet, Data catalog, schema-on-read, docker, NoSQL, Cassandra, MongoDB, dbt, Snowflake, Medallion, lineage, Trino oraz 8 usług AWS. Wcześniejsza treść istniejących notatek została pod nagłówkiem "Wcześniejsze notatki" albo "Szczegóły (notatki do SAA-C03)".
+- `00 Egzamin końcowy PW - mapa pytań`: 76 pytań technicznych i pytania problemowe, każde z linkiem do notatki. Notatki bez materiału z zajęć są oznaczone (LLM).
+- Nieprzeczytane: 8 prezentacji Studium przypadku, część prezentacji Cassandry i MongoDB, treść notatników ML i Spark, zrzuty ekranu w notatkach z CBD, `AWS Academy.pdf`. Szczegóły w sekcjach "Do zrobienia" stron źródeł.
+- Fiszek nie utworzono: powstają dopiero z pojęć z wypełnioną sekcją "Moimi słowami".
+- `tools/build_index.py`: pole `raw` strony źródła może być listą.

@@ -3,8 +3,8 @@ type: concept
 aliases: ["lineage", "rodowód danych", "pochodzenie danych"]
 domain: data-engineering
 tags: ["pw-bigdata", "rozmowa-de"]
-status: seed
-sources: ["sesja LLM, Claude Fable 5.2"]
+status: ok
+sources: ["sesja LLM, Claude Fable 5.2", "[[PW Chmury obliczeniowe CBD]]", "[[PW Projektowanie rozwiązań Big Data]]"]
 moje_slowami: false
 updated: 2026-12-18
 ---
@@ -16,10 +16,11 @@ updated: 2026-12-18
 ## Moimi słowami
 <!-- pisze tylko Piotr; agent tej sekcji nie wypełnia ani nie poprawia -->
 
-## Powiązane
-- [[dbt]] - buduje graf lineage z zależności między modelami
-- [[ETL]] - lineage opisuje kroki pipeline'u
-- [[Data catalog]] - miejsce, w którym lineage bywa prezentowany
+## Z zajęć
+- Chcemy widzieć, co jest źródłem raportu i co z czego jest zbudowane.
+- Data lineage i data quality to obowiązkowe elementy projektu danych.
+- [[dbt]] buduje graf lineage z zależności między modelami (`dbt docs generate`).
+- W wymaganiach platformy danych lineage należy do metadanych w katalogu ([[Data catalog]], [[Data platform]]).
 
-## Do uzupełnienia przy ingest
-- [[2026-06-26 chmury obliczeniowe]] - lineage i data quality jako obowiązkowe elementy projektu
+## Źródła
+- [[PW Chmury obliczeniowe CBD]] ([[2026-06-26 chmury obliczeniowe]]), [[PW Projektowanie rozwiązań Big Data]]

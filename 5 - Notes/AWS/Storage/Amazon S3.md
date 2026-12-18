@@ -1,12 +1,37 @@
 ---
 type: tool
-aliases: ["S3", "Simple Storage Service", "bucket"]
+aliases: ["S3", "Simple Storage Service", "bucket", "AWS S3", "magazyn obiektowy S3"]
 domain: aws
+tags: ["aws", "pw-bigdata", "saa-c03"]
 status: ok
-title: "Amazon S3"
-tags: ["aws"]
+sources: ["sesja LLM, Claude Fable 5.2", "[[PW Projektowanie rozwiązań Big Data]]"]
+updated: 2026-12-18
 created: 2026-06-09
 ---
+# Amazon S3
+
+> [!summary] W jednym zdaniu
+> Magazyn obiektowy AWS: dowolne pliki jako obiekty w bucketach, praktycznie bez limitu pojemności, z bardzo wysoką trwałością i klasami dostępu o różnej cenie.
+
+## Na egzamin PW
+**Czym jest.** Simple Storage Service. **Bucket** ma globalnie unikalną nazwę i region. **Obiekt** to klucz, dane (do 5 TB), metadane i opcjonalnie wersja. Struktura jest płaska; "katalogi" to prefiksy kluczy.
+
+**Do czego służy.** Podstawa jeziora danych ([[Data Lake]]), backup i archiwum, pliki aplikacji, wejście i wyjście dla Atheny, Glue, EMR i Redshift.
+
+**Jak działa.**
+- Dostęp przez HTTP API (PUT, GET, LIST). Obiekt zapisuje się w całości; nie da się zmienić fragmentu.
+- Dane są automatycznie replikowane w co najmniej trzech strefach dostępności (trwałość 11 dziewiątek). Partycjonowanie i skalowanie są po stronie usługi.
+- **Klasy dostępu:** Standard, Intelligent-Tiering, Standard-IA, Glacier. Reguły cyklu życia przenoszą obiekty między klasami.
+- **Bezpieczeństwo:** polityki IAM i polityki bucketu, blokada dostępu publicznego, szyfrowanie. Dodatkowo wersjonowanie i replikacja między regionami.
+- Compute jest oddzielony od storage: klaster można wyłączyć, dane zostają.
+
+**Strefy jeziora z zajęć:** landing-zone, raw, trusted, curated.
+
+**Porównania:** [[HDFS#HDFS vs AWS S3]], [[Block vs file vs object storage]].
+
+Pytania: czym jest, do czego służy i jak działa AWS S3; omów magazyn obiektowy AWS S3; porównaj HDFS i AWS S3; dlaczego magazyn obiektowy jest idealny dla dużych wolumenów.
+
+## Szczegóły (notatki do SAA-C03)
 
 istnieją block storage / file storage / object storage
 

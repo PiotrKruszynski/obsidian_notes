@@ -1,14 +1,47 @@
 ---
 type: tool
-aliases: ["Mongo"]
+aliases: ["Mongo", "Replica Set", "mongos", "oplog", "baza dokumentowa", "Aggregation Framework"]
 domain: bazy-danych
+tags: ["databases", "nosql", "pw-bigdata", "rozmowa-de"]
 status: ok
-title: "MongoDB"
-tags: ["databases", "nosql"]
+sources: ["[[PW Wprowadzenie do baz NoSQL]]"]
+updated: 2026-12-18
 created: 2026-06-09
 ---
-
 # MongoDB
+
+> [!summary] W jednym zdaniu
+> Dokumentowa baza NoSQL: dane to dokumenty w stylu JSON o dynamicznym schemacie, zgrupowane w kolekcje, z replikacją przez Replica Set i skalowaniem poziomym przez sharding.
+
+## Czym jest
+- Podstawową jednostką jest dokument: pary klucz-wartość, zagnieżdżone dokumenty i tablice. Dokumenty leżą w kolekcjach (odpowiednik tabel), kolekcje w bazach.
+- Schemat jest dynamiczny: w jednej kolekcji mogą być dokumenty o różnej strukturze. Dokument łatwo mapuje się na obiekt w języku programowania.
+- Każdy dokument ma unikalne pole `_id` (domyślnie ObjectId). Maksymalny rozmiar dokumentu to 16 MB.
+
+## Do czego służy
+- Dane obiektowe o zmiennej strukturze, katalogi, profile, IoT, historia transakcji do analizy.
+- Zalety: elastyczność, bogate indeksy (także na polach zagnieżdżonych i tablicach), prostota, dojrzałość.
+- Wady: ograniczone transakcje (szczególnie z shardingiem), ograniczone złączenia, redundancja danych, duże zapotrzebowanie na RAM, częsty wybór między wydajnością a spójnością.
+
+## Jak działa
+- **Modelowanie:** relację 1:1 i 1:n zapisuje się przez zagnieżdżenie (jedno zapytanie, dane w jednym dokumencie) albo przez referencję po id (dwa zapytania, jak w bazie relacyjnej).
+- **Replica Set:** jeden węzeł **Primary** przyjmuje wszystkie zapisy, węzły **Secondary** replikują dane na podstawie **oplogu** i mogą obsługiwać odczyty (dane bywają nieaktualne). Węzły wymieniają heartbeat.
+- **Failover:** gdy Primary pada, pozostałe węzły wybierają nowego w elekcji. **Arbiter** głosuje, ale nie trzyma danych. Priorytety sterują tym, kto zostaje Primary. Są też węzły ukryte i opóźnione (kopia bezpieczeństwa). Limit: 50 węzłów, 7 głosujących.
+- **Sharding:** kolekcja jest dzielona wg **klucza shardowania** na zakresy rozłożone między shardy (każdy shard to Replica Set). **Query Router (mongos)** kieruje zapytania, **Config Servers** trzymają mapę podziału, balancer przenosi fragmenty. Klucz shardowania musi mieć indeks i trudno go zmienić.
+- **Zapytania:** `find` z filtrami w stylu JSON, a do analiz **Aggregation Framework**: pipeline etapów `$match`, `$group`, `$sort`, `$project`, `$lookup`, `$unwind`.
+- W twierdzeniu CAP MongoDB jest zwykle klasyfikowane jako CP.
+
+## Na egzaminie
+- Czym jest, do czego służy i jak działa MongoDB?
+- Porównanie z Cassandrą: [[NoSQL#Cassandra vs MongoDB]].
+
+## Recepty
+- [[Skonfiguruj Replica Set i sharding w MongoDB]]
+
+## Źródła
+- [[PW Wprowadzenie do baz NoSQL]] (MongoDB: 01 - Wstęp, 02 - Struktura i model danych, 06 - Agregacja, 07 - Replikacja, 08 - Sharding)
+
+## Wcześniejsze notatki
 
 > [!summary] W jednym zdaniu
 > MongoDB to document database — przechowuje dane jako dokumenty BSON (JSON-like), bez sztywnego schematu. Dobra gdy dane są hierarchiczne i rzadko potrzebują JOIN-ów.

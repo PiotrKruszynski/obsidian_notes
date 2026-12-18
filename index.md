@@ -1,9 +1,9 @@
 # Index
 
 Plik generowany przez `tools/build_index.py` (2026-12-18). Nie edytuj ręcznie.
-Notatek: 444. Linia: nazwa (aliasy) - typ - opis. Dopisek `seed` oznacza notatkę do uzupełnienia.
+Notatek: 499. Linia: nazwa (aliasy) - typ - opis. Dopisek `seed` oznacza notatkę do uzupełnienia.
 
-Działy: [[#root]] · [[#ai-ml]] · [[#algorytmy]] · [[#aws]] · [[#bazy-danych]] · [[#c]] · [[#data-engineering]] · [[#docker]] · [[#fastapi]] · [[#projekty]] · [[#python]] · [[#recepty]] · [[#sieci]] · [[#testy]]
+Działy: [[#root]] · [[#ai-ml]] · [[#algorytmy]] · [[#aws]] · [[#bazy-danych]] · [[#c]] · [[#data-engineering]] · [[#docker]] · [[#fastapi]] · [[#projekty]] · [[#python]] · [[#recepty]] · [[#sieci]] · [[#testy]] · [[#zrodla]]
 
 ## root
 
@@ -13,12 +13,25 @@ Działy: [[#root]] · [[#ai-ml]] · [[#algorytmy]] · [[#aws]] · [[#bazy-danych
 
 - [[00 — MOC AI-ML]] (MOC AI-ML) - map - llm · LLM- Wiki · Agentic AI Architecture · constrains for agentic ai
 - [[Agentic AI Architecture]] (architektura agentowa, agentic AI, AI agents) - concept - brak opisu
+- [[Classification metrics]] (metryki klasyfikacji, miary jakości klasyfikacji, macierz pomyłek, confusion matrix) - concept - Miary jakości modelu przewidującego klasę wynikają z macierzy pomyłek: accuracy liczy wszystkie trafienia, precision i...
 - [[constrains for agentic ai]] (constraints for agentic AI, ograniczenia agentów AI) - concept - krótkie pliki
+- [[Convolutional neural network]] (CNN, sieć konwolucyjna, sieć splotowa, konwolucja) - concept - Sieć do danych o strukturze siatki, głównie obrazów: małe filtry przesuwają się po obrazie i wykrywają lokalne wzorce,...
+- [[Deep learning vs classical machine learning]] (deep learning, uczenie głębokie, DL vs ML, przewagi deep learning) - concept - Modele głębokie same uczą się cech z surowych danych i poprawiają się wraz z ilością danych, dlatego wygrywają na...
+- [[Egzamin PW - pytania problemowe ML]] (pytania problemowe ML, problemy ML na egzamin, churn z maili, klasyfikacja znaków drogowych) - concept - Dla każdego problemu ML odpowiedź ma cztery części: co sprawdzić w eksploracji danych, jak przygotować dane, jakie...
+- [[k-means]] (algorytm k-średnich, k-średnich, kmeans, klastrowanie) - concept - Algorytm klastrowania bez nadzoru: dzieli obserwacje na k grup, na przemian przypisując każdy punkt do najbliższego...
 - [[llm]] (large language model, duży model językowy) - concept - brak opisu · seed
 - [[LLM- Wiki]] (LLM Wiki, Karpathy wiki) - concept - Karpathy‑style
+- [[Machine learning]] (uczenie maszynowe, ML, supervised learning, unsupervised learning) - concept - Obszar sztucznej inteligencji, w którym algorytm buduje model na podstawie danych i poprawia się przez doświadczenie,...
 - [[MIT1 introduction to deep learning]] (deep learning, wprowadzenie do deep learning) - concept - iloczyn kropkowy
 - [[MIT2 RRN Transformers]] (RNN, Transformers, transformer, rekurencyjne sieci neuronowe) - concept - MIT pokazuje podstawowy schemat:
+- [[Multilayer perceptron]] (MLP, wielowarstwowy perceptron, prosta sieć neuronowa, sieć gęsta) - concept - Najprostsza sieć neuronowa: warstwa wejściowa, jedna lub kilka gęstych warstw ukrytych z nieliniową aktywacją i warstwa...
+- [[Neural network training]] (trenowanie sieci neuronowej, backpropagation, propagacja wsteczna, gradient descent) - concept - Trening sieci to powtarzanie czterech kroków: przepuść paczkę danych przez sieć, policz błąd funkcją straty, policz...
+- [[Recurrent neural network and LSTM]] (RNN, LSTM, sieć rekurencyjna, GRU) - concept - Sieć do sekwencji: przetwarza elementy po kolei i przenosi między krokami stan ukryty, czyli pamięć tego, co już...
+- [[Regression metrics]] (metryki regresji, miary jakości regresji, MAE, MSE) - concept - Miary błędu modelu przewidującego liczbę: MAE i RMSE mówią, o ile średnio się mylimy w jednostkach zmiennej, R² mówi,...
+- [[Text vectorization]] (wektoryzacja tekstu, bag of words, TF-IDF, word2vec) - concept - Zamiana tekstu na wektory liczb, na których może pracować model: od zliczania słów (bag of words, TF-IDF) po gęste...
+- [[Transfer learning]] (uczenie transferowe, fine-tuning, dostrajanie, pretrained model) - concept - Zamiast trenować sieć od zera, bierze się model wytrenowany na dużym zbiorze i dostosowuje go do własnego zadania na...
 - [[PyTorch]] (torch) - tool - images = torch.zeros(10, 3, 256, 256)
+- [[TensorFlow]] (TF, Keras, tf.keras, tensor) - tool - Otwarta biblioteka Google do obliczeń numerycznych i uczenia maszynowego, głównie do budowy i trenowania sieci...
 
 ## algorytmy
 
@@ -51,11 +64,11 @@ Działy: [[#root]] · [[#ai-ml]] · [[#algorytmy]] · [[#aws]] · [[#bazy-danych
 - [[serverless in AWS]] (serverless, bezserwerowe) - concept - definition · seed
 - [[tier]] (three-tier, architektura trójwarstwowa) - concept - logical layer of an application architecture with specific responsibility · seed
 - [[Amazon API Gateway]] (API Gateway, APIGW) - tool - API Gateway = managed service do tworzenia API (HTTP/REST/WebSocket)
-- [[Amazon Athena]] (Athena, AWS Athena) - tool - Athena → serverless query engine (SQL on S3)
+- [[Amazon Athena]] (Athena, AWS Athena) - tool - Serverless usługa AWS do interaktywnych zapytań SQL bezpośrednio na plikach w S3: nie ma klastra, płaci się za...
 - [[Amazon Aurora]] (Aurora, AWS Aurora) - tool - Aurora = AWS-native relational DB (MySQL/PostgreSQL compatible)
 - [[Amazon CloudFront]] (CloudFront, CDN) - tool - CloudFront = CDN (Content Delivery Network)
 - [[Amazon Data Firehose]] (Firehose, Kinesis Data Firehose, Kinesis Firehose) - tool - zarządzany potok dostarczania danych strumieniowych do miejsc docelowych.
-- [[Amazon DynamoDB]] (DynamoDB, Dynamo, DDB) - tool - AWS native technology
+- [[Amazon DynamoDB]] (DynamoDB, Dynamo, DDB, AWS DynamoDB) - tool - Serverless baza NoSQL AWS typu klucz-wartość i dokumentowa: odczyt i zapis po kluczu w milisekundach przy dowolnej...
 - [[Amazon EBS Volume]] (EBS, Elastic Block Store) - tool - EBS = block storage (pamięć blokowa) dla EC2
 - [[Amazon EC2]] (EC2, Elastic Compute Cloud) - tool - EC2 = compute (VM) w AWS
 - [[Amazon ECR]] (ECR, Elastic Container Registry) - tool - Prywatne repozytorium obrazów Docker na AWS.
@@ -63,7 +76,7 @@ Działy: [[#root]] · [[#ai-ml]] · [[#algorytmy]] · [[#aws]] · [[#bazy-danych
 - [[Amazon EFS - elastic file system]] (EFS, Elastic File System) - tool - EFS = POSIX file storage (system plików NFS) for Linux instanecs
 - [[Amazon EKS]] (EKS, Elastic Kubernetes Service, Kubernetes na AWS) - tool - EKS = managed Kubernetes (control plane by AWS)
 - [[Amazon ElastiCache]] (ElastiCache, Redis na AWS, Memcached) - tool - ElastiCache = managed in-memory cache (_Redis_, _Memcached_)
-- [[Amazon EMR]] (EMR, Elastic MapReduce, AWS EMR) - tool - EMR → managed big data platform (Hadoop/Spark ecosystem)
+- [[Amazon EMR]] (EMR, Elastic MapReduce, AWS EMR) - tool - Zarządzana platforma AWS do uruchamiania klastrów Big Data (Spark, Hadoop, Hive, HBase, Flink, Trino) bez ręcznej...
 - [[Amazon EventBridge]] (EventBridge, CloudWatch Events) - tool - centralny router zdarzeń event bus, który działa w modelu push + filtering + routing
 - [[Amazon GuardDuty]] (GuardDuty) - tool - logi + ML + threat intel → wykrywanie zagrożeń
 - [[Amazon Macie]] (Macie) - tool - S3 objects → analiza zawartości → wykrywanie danych wrażliwych
@@ -73,8 +86,9 @@ Działy: [[#root]] · [[#ai-ml]] · [[#algorytmy]] · [[#aws]] · [[#bazy-danych
 - [[Amazon Quicksight]] (QuickSight, AWS QuickSight) - tool - brak opisu · seed
 - [[Amazon RDS]] (RDS, Relational Database Service) - tool - RDBMS_ystem_ (=SQL _język_ /OLTP online transaction processing - _typ obciążenia_)
 - [[Amazon RDS Custom]] (RDS Custom) - tool - Amazon RDS Custom to wyspecjalizowana usługa bazodanowa przeznaczona dla silników:
-- [[Amazon Redshift]] (Redshift, AWS Redshift, Redshift Spectrum) - tool - Redshift → managed data warehouse (OLAP) online _analytical processing_
-- [[Amazon S3]] (S3, Simple Storage Service, bucket) - tool - Amazon S3 = object storage
+- [[Amazon Redshift]] (Redshift, AWS Redshift, Redshift Spectrum, hurtownia Redshift) - tool - Zarządzana hurtownia danych AWS: kolumnowa baza MPP z interfejsem SQL, która rozdziela zapytanie analityczne na wiele...
+- [[Amazon S3]] (S3, Simple Storage Service, bucket, AWS S3) - tool - Magazyn obiektowy AWS: dowolne pliki jako obiekty w bucketach, praktycznie bez limitu pojemności, z bardzo wysoką...
+- [[Amazon SageMaker]] (SageMaker, AWS SageMaker, SageMaker AI) - tool - Zarządzana platforma AWS do całego cyklu uczenia maszynowego: przygotowanie danych, trenowanie modeli na wynajętych...
 - [[Amazon SNS]] (SNS, Simple Notification Service) - tool - SNS = pub/sub messaging (push model)
 - [[Amazon SQS]] (SQS, Simple Queue Service, kolejka SQS) - tool - SQS = managed durable message queue (asynchronous decoupling layer między komponentami)
 - [[auto scaling group]] (ASG, Auto Scaling, EC2 Auto Scaling) - tool - scale out → increase instances
@@ -90,10 +104,10 @@ Działy: [[#root]] · [[#ai-ml]] · [[#algorytmy]] · [[#aws]] · [[#bazy-danych
 - [[AWS ENI]] (ENI, Elastic Network Interface) - tool - ENI (Elastic Network Interface) = virtual NIC w VPC (network identity)
 - [[AWS FSx]] (FSx, FSx for Lustre, FSx for Windows) - tool - FSx = managed file systems (nie object, nie block)
 - [[AWS Global Accelerator]] (Global Accelerator) - tool - Global Accelerator = network layer optimizer (TCP/UDP)
-- [[AWS Glue]] (Amazon Glue, Glue, Glue Data Catalog, Glue crawler) - tool - Glue → serverless batch ETL service + Data Catalog
+- [[AWS Glue]] (Amazon Glue, Glue, Glue Data Catalog, Glue crawler) - tool - Serverless usługa AWS do integracji danych: uruchamia joby ETL na Sparku bez zarządzania klastrem i prowadzi centralny...
 - [[AWS IAM Identity Center]] (IAM Identity Center, AWS SSO, SSO) - tool - one login (single sign-on) for all · seed
 - [[AWS Lake Formation]] (Lake Formation) - tool - Data Lake → centralne repo danych (S3) w raw form (structured + semi + unstructured)
-- [[AWS Lambda]] (Lambda, funkcja Lambda, FaaS) - tool - Lambda → serverless compute (run code without servers)
+- [[AWS Lambda]] (Lambda, funkcja Lambda, FaaS, FaaS w AWS) - tool - Usługa FaaS: uruchamia kod funkcji w odpowiedzi na zdarzenie, bez serwera do utrzymania, ze skalowaniem automatycznym i...
 - [[AWS Organizations]] (Organizations, SCP, Service Control Policies) - tool - AWS Organizations to control plane dla multi-account AWS → zamiast jednego konta robisz isolation + governance przez...
 - [[AWS Private Link]] (PrivateLink, AWS PrivateLink) - tool - PrivateLink = private connection to service via VPC Endpoint
 - [[AWS Route 53]] (Route 53, Route53, DNS w AWS) - tool - Route 53 = managed DNS + routing policy engine
@@ -108,7 +122,7 @@ Działy: [[#root]] · [[#ai-ml]] · [[#algorytmy]] · [[#aws]] · [[#bazy-danych
 - [[IAM]] (AWS IAM, Identity and Access Management, role IAM, IAM policy) - tool - IAM → authentication (who?) + authorization (what?)
 - [[Internet Gateway IGW]] (IGW, Internet Gateway) - tool - komponent VPC , który zapewnia dwukierunkową komunikację między zasobami w twojej chmurze a Internetem. Umożliwia...
 - [[Keyspaces for Apache Cassandra]] (Amazon Keyspaces, Keyspaces) - tool - managed Apache Cassandra-compatible database service
-- [[Kinesis Data Streams]] (Kinesis, KDS, Amazon Kinesis) - tool - KDS → real-time streaming platform (ordered, replay able event log)
+- [[Kinesis Data Streams]] (Kinesis, KDS, Amazon Kinesis, AWS Kinesis) - tool - Zarządzana usługa AWS do zbierania i trwałego przechowywania strumieni zdarzeń w czasie rzeczywistym: strumień dzieli...
 - [[load balancer]] (ELB, ALB, NLB, Elastic Load Balancing) - tool - Load Balancer = managed service, który rozdziela ruch na wiele backendów (targets)
 - [[NACLs]] (NACL, Network ACL, Network Access Control List) - tool - NACLs act as a firewall that controls traffic to and from your subnets.
 - [[NAT]] (NAT Gateway, NAT Instance, Network Address Translation) - tool - NAT = (tylko) outbound internet access dla private subnet , odpowiedź sama wraca
@@ -151,7 +165,7 @@ Działy: [[#root]] · [[#ai-ml]] · [[#algorytmy]] · [[#aws]] · [[#bazy-danych
 - [[MVCC — Snapshot Isolation]] (MVCC, snapshot isolation, multi-version concurrency control) - concept - MVCC (Multi-Version Concurrency Control) daje każdej transakcji "zdjęcie" bazy z momentu startu. Czytasz swoją kopię —...
 - [[Normalizacja (1NF, 2NF, 3NF)]] (normalizacja, normalization, 1NF, 3NF) - concept - Normalizacja to rozkładanie danych na tabele tak, by każdy fakt był zapisany raz — eliminuje powtarzanie i anomalie...
 - [[Normalizacja vs Denormalizacja]] (denormalizacja, denormalization) - concept - Normalizacja eliminuje duplikację danych kosztem JOIN-ów. Denormalizacja przyspiesza odczyty kosztem duplikacji i...
-- [[NoSQL]] (bazy NoSQL, nierelacyjne bazy danych) - concept - Teoria distributed systems: dlaczego NoSQL powstał, CAP, BASE, eventual consistency, replikacja, sharding, quorum...
+- [[NoSQL]] (bazy NoSQL, nierelacyjne bazy danych, Not only SQL, CAP) - concept - Nierelacyjne, rozproszone bazy danych, które rezygnują z części gwarancji baz relacyjnych (sztywny schemat, złączenia,...
 - [[NULL i logika trójwartościowa]] (NULL, three-valued logic, IS NULL) - concept - NULL znaczy "brak wartości / nieznane", a nie zero ani pusty string — i wciąga SQL w logikę trójwartościową...
 - [[Podzapytania (subqueries)]] (subquery, podzapytanie, podzapytanie skorelowane) - concept - Podzapytanie to zapytanie w zapytaniu; bywa skalarne (zwraca jedną wartość), wielowierszowe (do IN/EXISTS) albo...
 - [[Poziomy izolacji transakcji]] (isolation levels, READ COMMITTED, REPEATABLE READ, SERIALIZABLE) - concept - Pełna izolacja (serializable) jest droga, więc bazy oferują słabsze poziomy, z których każdy dopuszcza określone...
@@ -170,8 +184,8 @@ Działy: [[#root]] · [[#ai-ml]] · [[#algorytmy]] · [[#aws]] · [[#bazy-danych
 - [[WAL — Write-Ahead Log]] (WAL, write-ahead log, write ahead logging) - concept - WAL to append-only dziennik zmian na dysku. Każda modyfikacja trafia najpierw do WAL, potem do rzeczywistych struktur....
 - [[WHERE kontra HAVING]] (HAVING, WHERE vs HAVING) - concept - WHERE filtruje wiersze przed grupowaniem, HAVING filtruje grupy po grupowaniu — różnica wynika wprost z kolejności...
 - [[Window functions]] (funkcje okna, OVER, PARTITION BY, ROW_NUMBER) - concept - Funkcje okienkowe liczą wartość "po grupie" wierszy, ale — w przeciwieństwie do GROUP BY — nie zwijają wierszy: każdy...
-- [[Cassandra database]] (Cassandra, Apache Cassandra) - tool - main: #database #nosql #distributed #cassandra
-- [[MongoDB]] (Mongo) - tool - MongoDB to document database — przechowuje dane jako dokumenty BSON (JSON-like), bez sztywnego schematu. Dobra gdy dane...
+- [[Cassandra database]] (Cassandra, Apache Cassandra, CQL, SSTable) - tool - Rozproszona baza NoSQL typu wide-column bez węzła głównego: wszystkie węzły są równorzędne, dane są automatycznie...
+- [[MongoDB]] (Mongo, Replica Set, mongos, oplog) - tool - Dokumentowa baza NoSQL: dane to dokumenty w stylu JSON o dynamicznym schemacie, zgrupowane w kolekcje, z replikacją...
 - [[00 — Setup Sakila (Docker)]] (Sakila, baza Sakila, setup Sakila) - recipe - Sakila to przykładowa baza MySQL (wypożyczalnia DVD): ~16 tabel z realnymi relacjami M:N i łańcuchami kluczy obcych....
 - [[Seria 1 — SELECT i JOINy]] - project - Osiem zadań od prostego filtrowania do łańcuchów 4 JOIN-ów i LEFT JOIN z NULL-em. Najpierw rozwiąż sam w kontenerze (00...
 - [[Seria 2 — Agregacje i GROUP BY]] - project - Osiem zadań na GROUP BY, HAVING i pułapki COUNT-a z NULL-ami. Warunek wejścia: Seria 1 zrobiona — tu JOIN-y są...
@@ -213,35 +227,52 @@ Działy: [[#root]] · [[#ai-ml]] · [[#algorytmy]] · [[#aws]] · [[#bazy-danych
 
 ## data-engineering
 
-- [[00 Mapa Data Engineering]] (Mapa Data Engineering, MOC Data Engineering, MOC Big Data, mapa Big Data) - map - Pojęcia i narzędzia w kolejności nauki. Notatki ze statusem seed mają na razie jedno zdanie i czekają na ingest zajęć.
-- [[Big Data]] (3V, Volume Velocity Variety, Lambda architecture, Kappa architecture) - concept - Big data is _high-volume_, _high-velocity_ and _high-variety_ information assets that demand cost-effective, innovative... · pw-bigdata
-- [[Data catalog]] (katalog danych, katalog metadanych, metastore, Hive Metastore) - concept - Centralny spis metadanych: jakie tabele istnieją, jaki mają schemat i gdzie fizycznie leżą dane; z katalogu korzystają... · seed · pw-bigdata, rozmowa-de
-- [[Data Lake]] (jezioro danych) - concept - Data Lake to centralny storage (najczęściej object storage), gdzie trzymasz surowe dane w dowolnym formacie, a schemat... · seed · pw-bigdata
-- [[Data lakehouse]] (lakehouse, jezioro-hurtownia) - concept - Architektura, która na tanim object storage data lake daje cechy hurtowni (transakcje ACID, schemat, wersjonowanie)... · seed · pw-bigdata, rozmowa-de
-- [[Data lineage]] (lineage, rodowód danych, pochodzenie danych) - concept - Informacja, skąd pochodzą dane i przez jakie transformacje przeszły, zanim trafiły do tabeli lub raportu. · seed · pw-bigdata, rozmowa-de
-- [[Data warehouse]] (DWH, hurtownia danych, EDW, enterprise data warehouse) - concept - Centralna baza analityczna z danymi z wielu systemów, oczyszczonymi i ułożonymi w ustalony schemat przed zapisem... · seed · pw-bigdata, rozmowa-de
+- [[00 Egzamin końcowy PW - mapa pytań]] (egzamin, egzamin końcowy, pytania egzaminacyjne, mapa pytań) - map - Egzamin ustny, dwa pytania: techniczne i problemowe. Poniżej wszystkie 76 pytań technicznych z listy, każde z notatką,... · pw-bigdata
+- [[00 Mapa Data Engineering]] (Mapa Data Engineering, MOC Data Engineering, MOC Big Data, mapa Big Data) - map - Pojęcia i narzędzia w kolejności nauki. Lista pytań egzaminu z odpowiedziami: 00 Egzamin końcowy PW - mapa pytań. · pw-bigdata
+- [[Batch vs stream processing]] (przetwarzanie wsadowe i strumieniowe, batch processing, stream processing, przetwarzanie wsadowe) - concept - Przetwarzanie wsadowe liczy na danych zebranych z jakiegoś okresu (data at rest), a strumieniowe na danych w ruchu,... · pw-bigdata, rozmowa-de
+- [[Big Data]] (3V, Volume Velocity Variety, Lambda architecture, Kappa architecture) - concept - Zbiory danych o tak dużym wolumenie, szybkości napływu lub różnorodności, że tradycyjne systemy na jednej maszynie... · pw-bigdata
+- [[Block vs file vs object storage]] (magazyn blokowy, magazyn plikowy, magazyn obiektowy, block storage) - concept - Magazyn blokowy udostępnia surowe bloki dysku jednej maszynie, plikowy udostępnia wspólne drzewo katalogów przez sieć,... · pw-bigdata, rozmowa-de
+- [[Change Data Capture]] (CDC, przechwytywanie zmian, Debezium, log-based CDC) - concept - Technika przenoszenia zmian z bazy operacyjnej do innych systemów na bieżąco: każda operacja INSERT, UPDATE i DELETE... · pw-bigdata, rozmowa-de
+- [[Cloud service models]] (IaaS, PaaS, FaaS, SaaS) - concept - Cztery poziomy tego, ile zarządzania bierze na siebie dostawca chmury: IaaS daje maszyny, PaaS gotową platformę... · pw-bigdata, rozmowa-de
+- [[Data catalog]] (katalog danych, katalog metadanych, metastore, Hive Metastore) - concept - Centralny spis metadanych: jakie zbiory i tabele istnieją, jaki mają schemat, gdzie leżą, skąd pochodzą i kto za nie... · pw-bigdata, rozmowa-de
+- [[Data file formats]] (formaty danych, formaty plików, CSV, JSON) - concept - CSV, JSON i XML to tekstowe formaty wierszowe czytelne dla człowieka, Avro to binarny format wierszowy ze schematem, a... · pw-bigdata, rozmowa-de
+- [[Data Lake]] (jezioro danych, data lake, strefy jeziora danych, landing zone) - concept - Centralne repozytorium, zwykle na tanim magazynie obiektowym, w którym trzyma się surowe dane w dowolnym formacie, a... · pw-bigdata, rozmowa-de
+- [[Data lakehouse]] (lakehouse, jezioro-hurtownia, trzecia generacja platform danych) - concept - Trzecia generacja platform danych: jezioro danych na magazynie obiektowym, któremu warstwa formatu tabel dodaje cechy... · pw-bigdata, rozmowa-de
+- [[Data lineage]] (lineage, rodowód danych, pochodzenie danych) - concept - Informacja, skąd pochodzą dane i przez jakie transformacje przeszły, zanim trafiły do tabeli lub raportu. · pw-bigdata, rozmowa-de
+- [[Data Mesh]] (data mesh, siatka danych, dane jako produkt, data as a product) - concept - Zdecentralizowana architektura danych: zamiast jednego centralnego zespołu i jeziora każda domena biznesowa sama... · pw-bigdata, rozmowa-de
+- [[Data platform]] (platforma danych, nowoczesna platforma danych, wymagania funkcjonalne platformy danych, data governance) - concept - Zestaw procesów i narzędzi, który prowadzi dane od źródeł przez pozyskiwanie i przechowywanie do konsumpcji, z... · pw-bigdata, rozmowa-de
+- [[Data warehouse]] (DWH, hurtownia danych, EDW, enterprise data warehouse) - concept - Centralna baza analityczna z danymi z wielu systemów, oczyszczonymi i ułożonymi w ustalony model przed zapisem, pod... · pw-bigdata, rozmowa-de
+- [[Egzamin PW - pytania problemowe]] (pytania problemowe, projektowanie systemu Big Data, system design Big Data, prototyp systemu raportowania) - concept - Schemat odpowiedzi na pytania problemowe z projektowania: najpierw pytania o wymagania, potem pipeline od źródła do... · pw-bigdata, rozmowa-de
 - [[ETL]] (ELT, Extract Transform Load, ETL vs ELT, ekstrakcja transformacja ładowanie) - concept - Proces przenoszenia danych ze źródeł do miejsca analizy w trzech krokach: extract (pobierz), transform (przekształć),... · pw-bigdata, rozmowa-de
-- [[MapReduce]] (Map Reduce, map reduce) - concept - definition · seed · pw-bigdata
-- [[Medallion architecture]] (medallion, bronze silver gold, architektura medalionowa, warstwy bronze silver gold) - concept - Układ warstw danych w lakehouse: bronze (dane surowe), silver (oczyszczone i ujednolicone), gold (agregaty i modele... · seed · pw-bigdata, rozmowa-de
-- [[OLTP vs OLAP]] (OLTP, OLAP, Online Transaction Processing, Online Analytical Processing) - concept - OLTP to obsługa wielu krótkich transakcji na pojedynczych rekordach (systemy operacyjne, zapis wierszowy), a OLAP to... · seed · pw-bigdata, rozmowa-de
-- [[Open table formats]] (Delta Lake, Apache Iceberg, Iceberg, Apache Hudi) - concept - Warstwa metadanych nad plikami (zwykle Parquet) w object storage, która daje tabelom transakcje ACID, ewolucję schematu... · seed · pw-bigdata, rozmowa-de
-- [[Parquet]] (Apache Parquet, format kolumnowy, columnar format, columnar storage) - concept - Kolumnowy format plików: wartości jednej kolumny leżą obok siebie, więc zapytanie analityczne czyta tylko potrzebne... · seed · pw-bigdata, rozmowa-de
-- [[Schema-on-write vs Schema-on-read]] (schema-on-read, schema-on-write, schema on read, schemat przy odczycie) - concept - Schema-on-write wymusza schemat przy zapisie (baza relacyjna, hurtownia), a schema-on-read zapisuje dane tak, jak... · seed · pw-bigdata, rozmowa-de
-- [[Apache Hadoop]] (Hadoop) - tool - Hadoop = batch processing + distributed storage HDFS · pw-bigdata
-- [[Apache Kafka]] (Kafka, broker komunikatów, topic, consumer group) - tool - Rozproszony log zdarzeń: producenci dopisują komunikaty do topiców podzielonych na partycje, a konsumenci czytają je we... · seed · pw-bigdata, rozmowa-de
-- [[Apache Spark]] (Spark, PySpark, RDD, Spark DataFrame) - tool - Hadoop · seed
-- [[dbt]] (data build tool, dbt Core, dbt-core, modele dbt) - tool - Narzędzie do transformacji danych w SQL wewnątrz hurtowni (krok T w ELT): modele to zapytania SELECT, które dbt... · seed · pw-bigdata, rozmowa-de
-- [[HDFS]] (Hadoop Distributed File System, NameNode, DataNode) - tool - definition · seed · pw-bigdata
-- [[Snowflake]] (Snowflake Data Cloud, virtual warehouse, hurtownia Snowflake) - tool - Chmurowa hurtownia danych z rozdzielonym storage i compute: dane leżą raz, a zapytania wykonują niezależnie skalowane... · seed · pw-bigdata, rozmowa-de
-- [[Trino]] (Presto, PrestoDB, PrestoSQL, Presto i Trino) - tool - Rozproszony silnik zapytań SQL bez własnego storage: odpytuje dane tam, gdzie leżą (S3, HDFS, bazy). Trino to fork... · seed · pw-bigdata, rozmowa-de
-- [[YARN]] (Yet Another Resource Negotiator, Hadoop YARN) - tool - definition · seed · pw-bigdata
+- [[Infrastructure as Code]] (IaC, infrastruktura jako kod, Terraform, CloudFormation) - concept - Podejście, w którym infrastrukturę (sieci, maszyny, bazy, uprawnienia) opisuje się w plikach trzymanych w repozytorium,... · pw-bigdata, rozmowa-de
+- [[Lambda vs Kappa architecture]] (architektura Lambda, architektura Kappa, Lambda architecture, Kappa architecture) - concept - Lambda prowadzi dane dwiema ścieżkami, wsadową (dokładną) i strumieniową (szybką), i łączy ich wyniki, a Kappa ma jedną... · pw-bigdata, rozmowa-de
+- [[MapReduce]] (Map Reduce, map reduce, Hadoop MapReduce, map shuffle reduce) - concept - Model programowania rozproszonego: funkcja map zamienia rekordy na pary klucz-wartość, system grupuje je po kluczu... · pw-bigdata
+- [[Medallion architecture]] (medallion, bronze silver gold, architektura medalionowa, warstwy bronze silver gold) - concept - Układ warstw danych w lakehouse: bronze (dane surowe), silver (oczyszczone i ujednolicone), gold (agregaty i modele... · pw-bigdata, rozmowa-de
+- [[OLTP vs OLAP]] (OLTP, OLAP, Online Transaction Processing, Online Analytical Processing) - concept - OLTP to bazy operacyjne obsługujące wiele krótkich transakcji na pojedynczych rekordach, a OLAP to hurtownie i silniki... · pw-bigdata, rozmowa-de
+- [[Open table formats]] (Delta Lake, Apache Iceberg, Iceberg, Apache Hudi) - concept - Warstwa metadanych nad plikami danych (Parquet, ORC) w magazynie obiektowym, która zarządza nimi jak tabelą i nadaje... · pw-bigdata, rozmowa-de
+- [[Parquet]] (Apache Parquet, format kolumnowy, columnar format, columnar storage) - concept - Otwarty, binarny, kolumnowy format plików: wartości jednej kolumny leżą obok siebie, więc zapytanie analityczne czyta... · pw-bigdata, rozmowa-de
+- [[Quality attributes of Big Data systems]] (atrybuty jakości, atrybuty jakości systemów Big Data, skalowanie horyzontalne, wysoka dostępność) - concept - Sześć cech, którymi opisuje się wymagania niefunkcjonalne platformy danych: skalowanie horyzontalne, wysoka dostępność,... · pw-bigdata, rozmowa-de
+- [[Schema-on-write vs Schema-on-read]] (schema-on-read, schema-on-write, schema on read, schemat przy odczycie) - concept - Schema-on-write wymusza schemat w chwili zapisu (baza relacyjna, hurtownia), a schema-on-read zapisuje dane tak, jak... · pw-bigdata, rozmowa-de
+- [[Apache Airflow]] (Airflow, DAG, orkiestracja, orkiestrator) - tool - Platforma do orkiestracji: potoki danych definiuje się w Pythonie jako grafy zadań (DAG), a Airflow uruchamia je wg... · pw-bigdata, rozmowa-de
+- [[Apache Hadoop]] (Hadoop, ekosystem Hadoop, Hadoop vs RDBMS) - tool - Otwarty framework do rozproszonego składowania (HDFS) i wsadowego przetwarzania (MapReduce na YARN) dużych zbiorów... · pw-bigdata
+- [[Apache HBase]] (HBase, Hadoop database, RegionServer, HMaster) - tool - Rozproszona baza NoSQL typu wide-column zbudowana na HDFS i wzorowana na Google Bigtable: daje szybki losowy odczyt i... · pw-bigdata, rozmowa-de
+- [[Apache Hive]] (Hive, HiveQL, Hive Metastore, Beeline) - tool - Hurtownia danych na Hadoopie: zapytania HiveQL (prawie SQL) na plikach w HDFS lub S3 są tłumaczone na joby MapReduce,... · pw-bigdata, rozmowa-de
+- [[Apache Kafka]] (Kafka, broker komunikatów, topic, consumer group) - tool - Rozproszony, trwały log zdarzeń: producenci dopisują wiadomości do topiców podzielonych na partycje, a wielu... · pw-bigdata, rozmowa-de
+- [[Apache NiFi]] (NiFi, FlowFile, procesor NiFi, backpressure) - tool - System do automatyzacji przepływu danych między systemami: flow składa się w przeglądarce z gotowych procesorów... · pw-bigdata, rozmowa-de
+- [[Apache Spark]] (Spark, PySpark, RDD, Spark DataFrame) - tool - Zunifikowany silnik analityczny do przetwarzania dużych danych na klastrze: liczy głównie w pamięci, obsługuje batch i... · pw-bigdata
+- [[dbt]] (data build tool, dbt Core, dbt-core, modele dbt) - tool - Narzędzie do transformacji danych w SQL wewnątrz hurtowni (krok T w ELT): modele to zapytania SELECT, które dbt... · pw-bigdata, rozmowa-de
+- [[HDFS]] (Hadoop Distributed File System, NameNode, DataNode, HDFS vs S3) - tool - Rozproszony system plików Hadoopa: plik jest dzielony na duże bloki, replikowane na wielu maszynach, a jeden węzeł... · pw-bigdata
+- [[Snowflake]] (Snowflake Data Cloud, virtual warehouse, hurtownia Snowflake) - tool - Chmurowa hurtownia danych z rozdzielonym storage i compute: dane leżą raz, a zapytania wykonują niezależnie skalowane... · pw-bigdata, rozmowa-de
+- [[Trino]] (Presto, PrestoDB, PrestoSQL, Presto i Trino) - tool - Rozproszony silnik zapytań SQL bez własnego storage: odpytuje dane tam, gdzie leżą (S3, HDFS, bazy). Trino to otwarty... · pw-bigdata, rozmowa-de
+- [[YARN]] (Yet Another Resource Negotiator, Hadoop YARN, ResourceManager, NodeManager) - tool - Zarządca zasobów klastra Hadoop: przydziela aplikacjom kontenery z CPU i RAM i pilnuje ich wykonania. · pw-bigdata
 
 ## docker
 
-- [[docker]] (kontener, container, konteneryzacja) - tool - narzędzie do konteneryzacji, które umożliwia tworzenie, uruchamianie i zarządzanie aplikacjami w odizolowanych...
+- [[docker]] (kontener, container, konteneryzacja, Docker) - tool - Narzędzie do pakowania aplikacji razem z zależnościami w przenośne kontenery, które uruchamiają się tak samo na...
 - [[docker compose]] (docker-compose, compose.yaml) - tool - To narzędzie służące do definiowania i uruchamiania wielu kontenerów jako jednej aplikacji (np. Django + PostgreSQL +... · seed
 - [[docker file]] (Dockerfile) - tool - To plik tekstowy z instrukcjami budowania obrazu Dockera. Zawiera m.in. bazowy obraz (FROM), polecenia kopiujące pliki,... · seed
 - [[docker image]] (obraz Docker, image) - tool - Obraz Dockera to niezmienna „migawka” środowiska aplikacji: zawiera system plików, zależności, kod źródłowy i... · seed
+- [[Kubernetes]] (K8s, k8s, orkiestracja kontenerów, pod) - tool - Platforma do orkiestracji kontenerów: opisujesz stan docelowy aplikacji, a Kubernetes rozmieszcza kontenery na klastrze...
 - [[tmux]] (terminal multiplexer) - tool - brak opisu
 
 ## fastapi
@@ -394,6 +425,7 @@ Działy: [[#root]] · [[#ai-ml]] · [[#algorytmy]] · [[#aws]] · [[#bazy-danych
 - [[proxy]] (wzorzec proxy, pełnomocnik) - concept - to pudełko , które może ograniczać dostęp do oryginalnej funkcji obiektu, może modyfikować, może dodawać mu różnych...
 - [[pure functions]] (czyste funkcje, pure function, side effects) - concept - są deterministyczne - dla tego samego inputu, dają ten sam output,
 - [[python concepts]] (koncepcje Pythona) - concept - Python jest językiem interpretowanym — kod wykonuje interpreter CPython. Istnieje też kompilacja JIT (PyPy). Jak nie...
+- [[Python w pracy z danymi]] (zalety i wady Pythona, Python do danych, Python data engineering, Python pros and cons) - concept - Python jest domyślnym językiem pracy z danymi dzięki prostocie i ekosystemowi bibliotek, a płaci za to wolnym...
 - [[race condition]] (wyścig, thread safety, Lock) - concept - Wyobraź sobie, że:
 - [[range()]] (range) - concept - generator danych
 - [[reactive programming]] (programowanie reaktywne) - concept - reagujemy na streaming danych · seed
@@ -436,8 +468,19 @@ Działy: [[#root]] · [[#ai-ml]] · [[#algorytmy]] · [[#aws]] · [[#bazy-danych
 
 ## recepty
 
+- [[Podstawowe komendy Dockera]] (docker run, docker ps, docker exec, Dockerfile przykład) - recipe - Uruchomić kontener, zajrzeć do środka, zbudować własny obraz i postawić kilka serwisów jednym plikiem.
+- [[Podstawowe komendy HBase shell]] (hbase shell, hbase create scan put get, hbase snapshot) - recipe - Utworzyć tabelę, zapisać i odczytać dane, zrobić snapshot.
+- [[Podstawowe komendy Hive i Beeline]] (hive cli, beeline, hiveql ddl, hive komendy) - recipe - Połączyć się z Hive, uruchomić zapytanie i skrypt, utworzyć bazę i tabelę.
 - [[raw — schowek do inboxu]] (raw, schowek do inboxu, funkcja raw) - recipe - Funkcja zsh: kopiujesz odpowiedź LLM (Cmd+C), piszesz raw nazwa-pliku [model] → plik ląduje w 1 - Raw Notes/ z datą i...
+- [[Skonfiguruj Replica Set i sharding w MongoDB]] (mongo replica set, rs.initiate, sh.addShard, mongodb sharding komendy) - recipe - Postawić Replica Set, a potem klaster z shardingiem.
+- [[Skonwertuj JSON do Parquet w AWS Glue]] (glue json parquet, glue etl job, konwersja do parquet) - recipe - Surowy plik JSON w S3 zamienić na Parquet partycjonowany po kolumnie, gotowy do zapytań w Athenie.
 - [[terminal]] (komendy terminala) - recipe - cat ~/.python_history - historia komend + shell · seed
+- [[Uruchom aplikację PySpark przez spark-submit]] (spark-submit, SparkSession builder, executor memory, zasoby executorów) - recipe - Wysłać aplikację PySpark na klaster i dobrać zasoby executorów.
+- [[Uruchom job PySpark na EMR przez add-steps]] (emr add-steps, spark na emr, emr step) - recipe - Wykonać aplikację PySpark z S3 jako krok (step) na klastrze EMR.
+- [[Uruchom Kafkę w Dockerze i wyślij pierwsze wiadomości]] (kafka docker, kafka console producer, kafka console consumer, kafka-topics) - recipe - Lokalny broker Kafki (tryb KRaft) w kontenerze, jeden topic, producent i konsument z linii komend.
+- [[Uruchom NiFi w Dockerze]] (nifi docker, nifi docker-compose, nifi python processor) - recipe - Lokalne NiFi 2.x w kontenerze z własnym procesorem w Pythonie.
+- [[Utwórz tabelę w Athenie na danych Parquet]] (athena create external table, msck repair table, athena tabela zewnętrzna) - recipe - Odpytywać SQL-em pliki Parquet z S3 przez tabelę zewnętrzną w Glue Data Catalog.
+- [[Zbuduj strumień Kinesis, Lambda i Managed Flink]] (kinesis lambda flink, wykrywanie anomalii w strumieniu, sliding windows flink) - recipe - Zasymulować strumień zdarzeń i wykrywać w nim anomalie w oknach przesuwnych: Lambda produkuje, Kinesis transportuje,...
 
 ## sieci
 
@@ -491,14 +534,23 @@ Działy: [[#root]] · [[#ai-ml]] · [[#algorytmy]] · [[#aws]] · [[#bazy-danych
 - [[unit tests]] (testy jednostkowe, unit test) - concept - odizolowane środowisko · seed
 - [[pytest]] (py.test) - tool - test runner do testów automatycznych w Pythonie. Upraszcza pisanie testów (brak klas testowych), oferuje czytelne...
 
+## zrodla
+
+- [[PW Chmury obliczeniowe CBD]] (Przetwarzanie Big Data z wykorzystaniem chmur obliczeniowych, CBD, chmury obliczeniowe) - source - Folder przedmiotu w ~/projects/big-data-pw jest pusty. Jedynym źródłem są własne notatki z zajęć: 2026-04-19 big data i...
+- [[PW Egzamin końcowy]] (egzamin końcowy Big Data, pytania egzamin końcowy) - source - Plik: pytania egzamin koncowy.pdf (3 strony).
+- [[PW HBD Apache Hadoop 1]] (HBD Hadoop 1, Hadoop 1 prezentacje) - source - Pliki: 01 - Wprowadzenie do Big Data.pdf, 02 - Apache Hadoop - wprowadzenie.pdf, 03 - Apache Hadoop Yarn.pdf, 04 -...
+- [[PW HBD Apache Hadoop 2]] (HBD Hadoop 2, Hadoop 2 prezentacje) - source - Pliki: 06 - Apache HBase.pdf (73 slajdy), 07 - Apache Hive.pdf (27), 08-Apache NiFi.pdf (57). Własne notatki z tych...
+- [[PW HBD Apache Spark]] (HBD Spark, Spark day1 day2 day3) - source - Prowadzący: Patryk Pilarski. Pliki: day1.pdf, day2.pdf, day3.pdf, instrukcje Cloud9_setup.pdf, EMR_setup.pdf,...
+- [[PW Pozyskiwanie danych i przetwarzanie strumieniowe]] (Pozyskiwanie danych i przetwarzanie strumieniowe, AirCheck Kraków) - source - Archiwum zajecia_materialy.zip: prezentacje Docker-wprowadzenie.pdf (31 slajdów), NiFi-wprowadzenie.pdf (25),...
+- [[PW Programowanie zorientowane na dane]] (Programowanie zorientowane na dane, PZND) - source - Prowadzący: Piotr Nazimek. Pliki: Prezentacja (ekran).pdf (73 slajdy, wersja do druku ma tę samą treść), AWS...
+- [[PW Projektowanie rozwiązań Big Data]] (Projektowanie rozwiązań Big Data, projekt grupowy Big Data) - source - Prowadzący: Damian Warszawski. Pliki: prezentacja projektowanie-rozwiązań-big-data.pdf (59 slajdów), diagramy...
+- [[PW Studium przypadku]] (Studium przypadku, case studies Big Data) - source - Osiem prezentacji gości (PDF, razem około 440 slajdów). Żadna nie została jeszcze przeczytana przez agenta: poniżej...
+- [[PW Uczenie maszynowe w rozwiązaniach Big Data]] (Uczenie maszynowe w rozwiązaniach Big Data, ML w Big Data) - source - Prowadzący: Wojciech Stasiuk. Pliki: prezentacja Wprowadzenie do technologii Big Data - ML.pdf (28 slajdów), archiwa z...
+- [[PW Wprowadzenie do baz NoSQL]] (Wprowadzenie do baz NoSQL, NoSQL prezentacje) - source - Prowadzący: Rafał Kaszczuk. Pliki: Wprowadzenie do technologii Big Data/Wprowadzenie do baz NoSQL.pdf (46 slajdów,...
+- [[PW Wprowadzenie do technologii Big Data]] (Wprowadzenie do technologii Big Data) - source - Prowadzący: Patryk Pilarski. Pliki: Wprowadzenie do technologii Big Data.pdf (57 slajdów), Wprowadzenie do baz...
+
 ## Czeka na ingest
 
-- [[2026-03-08 BigData]] (`2 - Source Materials/PW Big Data`)
-- [[2026-03-14 BigData Programowanie zorientowane na dane]] (`2 - Source Materials/PW Big Data`)
-- [[2026-04-19 big data]] (`2 - Source Materials/PW Big Data`)
-- [[2026-06-13 hadoop 2]] (`2 - Source Materials/PW Big Data`)
-- [[2026-06-14 spark3]] (`2 - Source Materials/PW Big Data`)
-- [[2026-06-26 chmury obliczeniowe]] (`2 - Source Materials/PW Big Data`)
 - [[commands_python_installation_guide]] (`1 - Raw Notes`)
 - [[new note]] (`1 - Raw Notes`)
 - [[python]] (`1 - Raw Notes`)

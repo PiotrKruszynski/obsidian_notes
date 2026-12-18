@@ -1,14 +1,81 @@
 ---
 type: concept
-aliases: ["bazy NoSQL", "nierelacyjne bazy danych"]
+aliases: ["bazy NoSQL", "nierelacyjne bazy danych", "Not only SQL", "CAP", "twierdzenie CAP", "BASE", "ACID vs BASE", "sharding", "replikacja", "SQL vs NoSQL bazy", "Cassandra vs MongoDB"]
 domain: bazy-danych
+tags: ["databases", "pw-bigdata", "rozmowa-de"]
 status: ok
-title: "NoSQL"
-tags: ["databases"]
+sources: ["[[PW Wprowadzenie do baz NoSQL]]", "[[PW HBD Apache Hadoop 2]]", "sesja LLM, Claude Fable 5.2"]
+moje_slowami: false
+updated: 2026-12-18
 created: 2026-06-09
 ---
+# NoSQL
 
-# NoSQL — systemy rozproszone i architektura
+> [!summary] W jednym zdaniu
+> Nierelacyjne, rozproszone bazy danych, które rezygnują z części gwarancji baz relacyjnych (sztywny schemat, złączenia, pełne ACID) w zamian za skalowanie poziome, wydajność i wysoką dostępność.
+
+## Podstawy z wykładu
+- NoSQL czytaj "Not only SQL". Termin z 1998, w powszechnym użyciu od 2009.
+- **Założenia:** wydajność i elastyczność ważniejsze od normalizacji; prosta skalowalność pozioma niewidoczna dla aplikacji; brak pojedynczego punktu awarii; brak ścisłych schematów; architektura shared nothing.
+- **Przyczyny powstania:** potrzeba lepszej skalowalności (miliard użytkowników zamiast kilku tysięcy), zmiana proporcji odczytów do zapisów, dane niepasujące do sztywnego modelu, chęć użycia chmury.
+
+## Klasyfikacja
+| Typ | Model | Przykład | Typowe użycie |
+|---|---|---|---|
+| Klucz-wartość | klucz i nieprzezroczysta wartość | Redis, [[Amazon DynamoDB]] | cache, sesje, bardzo szybkie odczyty i zapisy |
+| Kolumnowe (wide-column) | wiersz z dowolnym zestawem kolumn, rodziny kolumn | [[Cassandra database\|Cassandra]], [[Apache HBase]] | bardzo dużo zapisów, szeregi czasowe, IoT |
+| Dokumentowe | dokument (JSON) z zagnieżdżeniami | [[MongoDB]] | dane obiektowe, zmienna struktura |
+| Grafowe | węzły i relacje z właściwościami | Neo4j | sieci powiązań, rekomendacje |
+
+## CAP i BASE
+- **Twierdzenie CAP (Brewera):** system rozproszony nie zapewni jednocześnie spójności (każdy odczyt dostaje najnowsze dane albo błąd), dostępności (każde żądanie dostaje odpowiedź) i odporności na partycjonowanie. Optymalizuje się dwie cechy.
+- **BASE:** Basically Available, Soft state, Eventually consistent. Słaba spójność, wysoka dostępność, optymistyczne podejście do wielodostępu. Przeciwieństwo ACID.
+- **N, R, W:** N to liczba replik, R to liczba replik czytanych, W to liczba replik potwierdzających zapis. Spójność jest zachowana, gdy R + W > N. R=1 i W=N daje szybki odczyt, R=N i W=1 szybki zapis, R=1 i W=1 maksymalną wydajność kosztem spójności.
+
+## Skalowanie
+- **Pionowe:** mocniejsza maszyna. **Poziome:** więcej węzłów.
+- **Replikacja:** kopie tych samych danych na wielu węzłach. Przyspiesza odczyt, ale odczyt z repliki może dać nieaktualne dane.
+- **Partycjonowanie (sharding):** podział danych między węzły. Przyspiesza zapis, a odczyt wymaga czasem łączenia wyników.
+- Zwykle łączy się oba: najpierw partycjonowanie, potem replikacja każdego fragmentu.
+- **Master-slave:** zapisy przyjmuje tylko master, repliki służą do odczytu (MongoDB, HBase). **Peer-to-peer:** wszystkie węzły są równorzędne (Cassandra).
+
+## SQL vs NoSQL
+| | SQL (relacyjne) | NoSQL |
+|---|---|---|
+| Model | tabele, wiersze, relacje | dokumenty, klucz-wartość, szerokie kolumny, grafy |
+| Schemat | sztywny, zdefiniowany z góry | elastyczny albo brak |
+| Skalowanie | głównie pionowe | poziome |
+| Spójność | ACID, silna | BASE, często spójność ostateczna (wybór wg CAP) |
+| Zapytania | SQL, złożone złączenia | proste, po kluczu; złączenia ograniczone |
+| Normalizacja | dane znormalizowane | denormalizacja, model pod zapytania |
+| Awarie | często pojedynczy serwer główny | brak pojedynczego punktu awarii |
+| Kiedy | transakcje, spójność, złożone raporty | ogromna skala, szybki zapis, zmienna struktura |
+
+Wniosek z wykładu: żadne nie jest lepsze w ogóle, wszystko zależy od przypadku użycia. Zobacz [[Kiedy SQL, kiedy NoSQL]].
+
+## Cassandra vs MongoDB
+| | [[Cassandra database\|Cassandra]] | [[MongoDB]] |
+|---|---|---|
+| Typ | wide-column | dokumentowa |
+| Architektura | peer-to-peer, pierścień, brak mastera | Replica Set z jednym Primary, sharding przez mongos |
+| Zapis | do dowolnego węzła, bardzo szybki | tylko do Primary |
+| CAP | AP z regulowaną spójnością | CP |
+| Model danych | tabele projektowane pod konkretne zapytania, klucz partycjonujący i sortujący | elastyczne dokumenty z zagnieżdżeniami, bogate indeksy |
+| Język | CQL, bez złączeń | zapytania w stylu JSON, Aggregation Framework |
+| Awaria węzła | bez przerwy w pracy | elekcja nowego Primary |
+| Kiedy | bardzo dużo zapisów, wiele centrów danych, IoT | zmienne dane obiektowe, szybki start, złożone odczyty |
+
+Druga dobra para na egzamin: [[Apache HBase]] vs Cassandra (HBase ma mastera i stoi na HDFS, jest CP; Cassandra jest bez mastera i AP).
+
+## Na egzaminie
+- Omów główne różnice pomiędzy bazami SQL a NoSQL.
+- Opisz i porównaj dwie dowolne bazy NoSQL.
+
+## Źródła
+- [[PW Wprowadzenie do baz NoSQL]], [[PW HBD Apache Hadoop 2]] (HBase: cechy NoSQL)
+- klasyfikacja CAP dla Cassandry i MongoDB oraz wiersze tabeli SQL vs NoSQL o normalizacji i awariach: sesja LLM, Claude Fable 5.2
+
+## Wcześniejsze notatki
 
 > [!summary] Zakres tej notatki
 > Teoria distributed systems: dlaczego NoSQL powstał, CAP, BASE, eventual consistency, replikacja, sharding, quorum R/W/N. Porównanie typów → [[types of databases|Typy baz danych]].

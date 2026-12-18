@@ -2,11 +2,35 @@
 type: tool
 aliases: ["EMR", "Elastic MapReduce", "AWS EMR"]
 domain: aws
+tags: ["aws", "pw-bigdata", "saa-c03"]
 status: ok
-title: "Amazon EMR"
-tags: ["aws"]
+sources: ["sesja LLM, Claude Fable 5.2", "[[PW Projektowanie rozwiązań Big Data]]"]
+updated: 2026-12-18
 created: 2026-06-09
 ---
+# Amazon EMR
+
+> [!summary] W jednym zdaniu
+> Zarządzana platforma AWS do uruchamiania klastrów Big Data (Spark, Hadoop, Hive, HBase, Flink, Trino) bez ręcznej instalacji i konfiguracji.
+
+## Na egzamin PW
+**Czym jest.** Elastic MapReduce. Odmiany: EMR on EC2 (klaster maszyn), EMR on EKS, EMR Serverless.
+
+**Do czego służy.** Duże joby [[Apache Spark]] i ETL, zapytania Hive i Trino, uczenie maszynowe na dużych danych, przeniesienie klastra Hadoop z własnej serwerowni do chmury.
+
+**Jak działa.**
+- **Węzły:** primary (zarządza klastrem, YARN ResourceManager), core (obliczenia i HDFS), task (same obliczenia, dobre do instancji spot).
+- **Dane:** w HDFS klastra albo w [[Amazon S3]] przez EMRFS. Przy danych w S3 klaster może być tymczasowy: powstaje na czas joba i znika.
+- **Praca:** jako **steps** (np. `spark-submit` na YARN) albo interaktywnie. Bootstrap actions instalują dodatki przy starcie.
+- Skalowanie przez zmianę liczby węzłów, także automatyczne. Opłata za instancje EC2 i dopłata za EMR.
+
+**Kiedy nie.** Prosty, rzadki ETL bez potrzeby strojenia: taniej i prościej w [[AWS Glue]].
+
+**Z labu.** Klaster emr-6.15.0 i job przez `aws emr add-steps`: [[Uruchom job PySpark na EMR przez add-steps]].
+
+Pytanie: czym jest, do czego służy i jak działa Amazon EMR.
+
+## Szczegóły (notatki do SAA-C03)
 
 >[!Definition]
 >- EMR → **managed big data platform (Hadoop/Spark ecosystem)**

@@ -1,12 +1,34 @@
 ---
 type: tool
-aliases: ["Redshift", "AWS Redshift", "Redshift Spectrum"]
+aliases: ["Redshift", "AWS Redshift", "Redshift Spectrum", "hurtownia Redshift"]
 domain: aws
+tags: ["aws", "pw-bigdata", "saa-c03"]
 status: ok
-title: "Amazon Redshift"
-tags: ["aws"]
+sources: ["sesja LLM, Claude Fable 5.2", "[[PW Projektowanie rozwiązań Big Data]]"]
+updated: 2026-12-18
 created: 2026-06-09
 ---
+# Amazon Redshift
+
+> [!summary] W jednym zdaniu
+> Zarządzana hurtownia danych AWS: kolumnowa baza MPP z interfejsem SQL, która rozdziela zapytanie analityczne na wiele węzłów.
+
+## Na egzamin PW
+**Czym jest.** [[Data warehouse]] w chmurze, zgodna składniowo z PostgreSQL. Wersje: klaster z węzłami albo Redshift Serverless.
+
+**Do czego służy.** Raporty i BI na dużych, ustrukturyzowanych danych, złożone agregacje i złączenia ([[OLTP vs OLAP]]). Nie do obsługi transakcji aplikacji.
+
+**Jak działa.**
+- **Leader node** przyjmuje zapytanie, buduje plan i rozsyła go do **compute nodes**, które liczą równolegle i odsyłają wyniki częściowe (architektura MPP).
+- **Zapis kolumnowy** z kompresją: zapytanie czyta tylko potrzebne kolumny.
+- **Klucz dystrybucji** decyduje, na którym węźle leży wiersz, a **klucz sortowania** pozwala pomijać bloki danych.
+- Dane ładuje się wsadowo poleceniem `COPY` z S3. **Redshift Spectrum** odpytuje pliki w S3 bez ładowania, korzystając z Glue Data Catalog.
+
+**Miejsce w pipeline.** Cel procesu [[ETL]] albo ELT (transformacje w hurtowni, np. [[dbt]]); źródło dla QuickSight.
+
+Pytanie: czym jest, do czego służy i jak działa Amazon Redshift. Przydatny też w: porównaj bazy operacyjne i hurtownie danych; porównaj Data Lake i Data Warehouse.
+
+## Szczegóły (notatki do SAA-C03)
 
 >[!Definition]
 >- Redshift → **managed [[Data warehouse|data warehouse]] ([[OLTP vs OLAP|OLAP]])** online _analytical processing_

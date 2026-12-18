@@ -1,12 +1,35 @@
 ---
 type: tool
-aliases: ["DynamoDB", "Dynamo", "DDB"]
+aliases: ["DynamoDB", "Dynamo", "DDB", "AWS DynamoDB"]
 domain: aws
+tags: ["aws", "pw-bigdata", "saa-c03"]
 status: ok
-title: "Amazon DynamoDB"
-tags: ["aws"]
+sources: ["sesja LLM, Claude Fable 5.2", "[[PW Projektowanie rozwiązań Big Data]]"]
+updated: 2026-12-18
 created: 2026-06-09
 ---
+# Amazon DynamoDB
+
+> [!summary] W jednym zdaniu
+> Serverless baza NoSQL AWS typu klucz-wartość i dokumentowa: odczyt i zapis po kluczu w milisekundach przy dowolnej skali, bez zarządzania serwerami.
+
+## Na egzamin PW
+**Czym jest.** W pełni zarządzana baza [[NoSQL]]. Wywodzi się z idei systemu Amazon Dynamo.
+
+**Do czego służy.** Obciążenia operacyjne o dużej skali i przewidywalnych wzorcach dostępu: koszyki, sesje, profile, stan gier, IoT, szybki magazyn wyników przetwarzania strumieniowego.
+
+**Jak działa.**
+- **Tabela** zawiera **elementy** (items) z atrybutami; elementy nie muszą mieć tych samych atrybutów.
+- **Klucz główny:** klucz partycji (hash) albo klucz partycji i klucz sortowania. Hash klucza partycji wybiera partycję, a dane są replikowane w trzech strefach dostępności.
+- **Odczyt** domyślnie ostatecznie spójny, opcjonalnie silnie spójny.
+- **Pojemność:** tryb provisioned (jednostki odczytu i zapisu, autoskalowanie) albo on-demand.
+- **Indeksy wtórne** (GSI, LSI) dają dodatkowe wzorce zapytań. **DynamoDB Streams** publikują zmiany ([[Change Data Capture]]). Są też TTL, transakcje i tabele globalne.
+
+**Kiedy nie.** Złączenia, zapytania ad hoc i analityka (do tego hurtownia albo Athena). Model trzeba zaprojektować pod znane zapytania.
+
+Pytanie: czym jest, do czego służy i jak działa Amazon DynamoDB. Kandydat do: porównaj dwie dowolne bazy NoSQL.
+
+## Szczegóły (notatki do SAA-C03)
 
 >[! Important]
 >- AWS native technology
