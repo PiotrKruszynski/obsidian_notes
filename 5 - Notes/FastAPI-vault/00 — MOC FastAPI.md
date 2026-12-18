@@ -1,4 +1,8 @@
 ---
+type: map
+aliases: ["MOC FastAPI"]
+domain: fastapi
+status: ok
 tags: [fastapi, moc]
 ---
 

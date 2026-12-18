@@ -1,13 +1,10 @@
 ---
+type: concept
+aliases: ["malloc", "void *", "size_t", "alokacja dynamiczna", "calloc"]
+domain: c
+status: ok
 tags: [c, koncepcja, pamięć, alokacja]
 powiązane: ["[[Stos kontra sterta]]", "[[free, leak i use-after-free]]", "[[Wskaźnik]]"]
-sr_due: 2026-07-02
-sr_last: 
-sr_grade: 
-sr_interval: 0
-sr_ease: 2.5
-sr_reps: 0
-sr_lapses: 0
 ---
 
 # malloc, void * i size_t

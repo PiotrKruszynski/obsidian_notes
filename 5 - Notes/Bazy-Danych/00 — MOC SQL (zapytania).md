@@ -1,6 +1,9 @@
 ---
+type: map
+aliases: ["MOC SQL (zapytania)"]
+domain: bazy-danych
+status: ok
 tags: ["interview", "moc", "sql"]
-typ: map-of-content
 ---
 
 # 00 — MOC: SQL (pod rozmowę kwalifikacyjną)

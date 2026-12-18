@@ -1,13 +1,10 @@
 ---
+type: concept
+aliases: ["router FastAPI"]
+domain: fastapi
+status: ok
 tags: [fastapi, architektura, koncepcja]
 powiązane: ["[[Path operation]]", "[[Depends — wstrzykiwanie zależności]]"]
-sr_due: 2026-07-14
-sr_last: 
-sr_grade: 
-sr_interval: 0
-sr_ease: 2.5
-sr_reps: 0
-sr_lapses: 0
 ---
 
 # APIRouter

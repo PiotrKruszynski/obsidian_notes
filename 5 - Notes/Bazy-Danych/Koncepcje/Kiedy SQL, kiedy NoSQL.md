@@ -1,11 +1,8 @@
 ---
-sr_due: 2026-07-04
-sr_last: 
-sr_grade: 
-sr_interval: 0
-sr_ease: 2.5
-sr_reps: 0
-sr_lapses: 0
+type: concept
+aliases: ["SQL vs NoSQL"]
+domain: bazy-danych
+status: ok
 ---
 # Kiedy SQL, kiedy NoSQL
 
@@ -36,7 +33,7 @@ Sieci społecznościowe, rekomendacje, zależności. Neo4j, ArangoDB.
 Pytania przy wyborze:
 
 1. **Czy potrzebujesz JOINów?** Tak → SQL. Nie → Document może być prostszy.
-2. **Czy dane mają sztywny schemat?** Tak → SQL (schema-on-write). Nie → Document (schema-on-read).
+2. **Czy dane mają sztywny schemat?** Tak → SQL (schema-on-write). Nie → Document ([[Schema-on-write vs Schema-on-read|schema-on-read]]).
 3. **Write-heavy, proste odczyty?** → LSM-based NoSQL (Cassandra).
 4. **Analytics na dużych zbiorach?** → Column-oriented (BigQuery, Redshift).
 5. **ACID transakcje wymagane?** → SQL (lub NewSQL).

@@ -1,17 +1,11 @@
 ---
-title: "Transakcje w Pythonie"
 type: concept
-topic: databases
+aliases: ["transakcje", "transaction"]
+domain: bazy-danych
+status: ok
+title: "Transakcje w Pythonie"
 tags: ["databases", "python", "context-managers"]
 created: 2026-06-09
-status: draft
-sr_due: 2026-07-14
-sr_last: 
-sr_grade: 
-sr_interval: 0
-sr_ease: 2.5
-sr_reps: 0
-sr_lapses: 0
 ---
 
 # Transakcje w Pythonie — context manager

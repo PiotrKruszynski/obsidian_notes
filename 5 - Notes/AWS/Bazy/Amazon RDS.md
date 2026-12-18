@@ -1,21 +1,15 @@
 ---
+type: tool
+aliases: ["RDS", "Relational Database Service"]
+domain: aws
+status: ok
 title: "Amazon RDS"
-type: service
-topic: aws
 tags: ["aws"]
 created: 2026-06-09
-status: draft
-sr_due: 2026-07-13
-sr_last: 
-sr_grade: 
-sr_interval: 0
-sr_ease: 2.5
-sr_reps: 0
-sr_lapses: 0
 ---
 
 >[!info]
->- RDBMS_ystem_ (=SQL _język_  /OLTP online transaction processing - _typ obciążenia_) 
+>- RDBMS_ystem_ (=SQL _język_  /[[OLTP vs OLAP|OLTP]] online transaction processing - _typ obciążenia_) 
 >- greate for _joints_ and _transactions_
 >- managed: _MySQL_, _PostgreSQL_, _MariaDB_, _Oracle_, _Microsoft SQL Server_, _IBM DB2_, _Aurora_ (AWS-native), Custom
 >- provisioned RDS Instance Size (vCPU i RAM) and [[Amazon EBS Volume]] Type & Size

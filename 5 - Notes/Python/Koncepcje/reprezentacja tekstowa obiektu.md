@@ -1,17 +1,11 @@
 ---
-title: "reprezentacja tekstowa obiektu"
 type: concept
-topic: python
+aliases: ["__repr__", "repr", "str vs repr"]
+domain: python
+status: ok
+title: "reprezentacja tekstowa obiektu"
 tags: ["python"]
 created: 2026-06-09
-status: draft
-sr_due: 2026-07-03
-sr_last: 
-sr_grade: 
-sr_interval: 0
-sr_ease: 2.5
-sr_reps: 0
-sr_lapses: 0
 ---
 
 ```bash

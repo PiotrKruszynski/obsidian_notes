@@ -1,13 +1,10 @@
 ---
+type: concept
+aliases: ["null terminator", "C string", "łańcuch znaków", "NUL"]
+domain: c
+status: ok
 tags: [c, koncepcja, stringi]
 powiązane: ["[[Wskaźnik]]", "[[Arytmetyka ASCII]]", "[[malloc, void gwiazdka i size_t]]"]
-sr_due: 2026-07-11
-sr_last: 
-sr_grade: 
-sr_interval: 0
-sr_ease: 2.5
-sr_reps: 0
-sr_lapses: 0
 ---
 
 # String i null terminator

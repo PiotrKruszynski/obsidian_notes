@@ -1,11 +1,8 @@
 ---
-sr_due: 2026-07-21
-sr_last: 
-sr_grade: 
-sr_interval: 0
-sr_ease: 2.5
-sr_reps: 0
-sr_lapses: 0
+type: concept
+aliases: ["declarative SQL", "język deklaratywny"]
+domain: bazy-danych
+status: ok
 ---
 # SQL jako język deklaratywny
 

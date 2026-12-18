@@ -1,13 +1,10 @@
 ---
+type: concept
+aliases: ["declaration vs definition", "deklaracja", "definicja", "extern"]
+domain: c
+status: ok
 tags: [c, koncepcja, fundament]
 powiązane: ["[[Header file]]", "[[Potok kompilacji w C]]"]
-sr_due: 2026-07-08
-sr_last: 
-sr_grade: 
-sr_interval: 0
-sr_ease: 2.5
-sr_reps: 0
-sr_lapses: 0
 ---
 
 # Deklaracja kontra definicja

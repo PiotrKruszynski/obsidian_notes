@@ -1,6 +1,9 @@
 ---
+type: map
+aliases: ["MASTER MOC Bazy danych (SQL + DDIA)"]
+domain: bazy-danych
+status: ok
 tags: ["databases", "ddia", "moc", "sql"]
-typ: master-map-of-content
 ---
 
 # 00 — MASTER MOC: Bazy danych (SQL + DDIA)

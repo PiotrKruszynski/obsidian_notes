@@ -1,17 +1,11 @@
 ---
-title: "jevons paradox"
 type: project
-topic: projects
+aliases: ["paradoks Jevonsa"]
+domain: projekty
+status: seed
+title: "jevons paradox"
 tags: ["projects"]
 created: 2026-06-09
-status: draft
-sr_due: 2026-07-19
-sr_last: 
-sr_grade: 
-sr_interval: 0
-sr_ease: 2.5
-sr_reps: 0
-sr_lapses: 0
 ---
 
 zwiększenie efektywności prowadzi do zwiększenia zużycia

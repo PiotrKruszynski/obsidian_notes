@@ -1,13 +1,10 @@
 ---
+type: concept
+aliases: ["subquery", "podzapytanie", "podzapytanie skorelowane"]
+domain: bazy-danych
+status: ok
 tags: ["sql"]
 powiązane: ["[[EXISTS kontra IN]]", "[[CTE (WITH)]]", "[[Agregacje i GROUP BY]]"]
-sr_due: 2026-07-21
-sr_last: 
-sr_grade: 
-sr_interval: 0
-sr_ease: 2.5
-sr_reps: 0
-sr_lapses: 0
 ---
 
 # Podzapytania (subqueries)

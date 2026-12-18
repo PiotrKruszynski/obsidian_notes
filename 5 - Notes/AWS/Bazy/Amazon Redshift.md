@@ -1,21 +1,15 @@
 ---
+type: tool
+aliases: ["Redshift", "AWS Redshift", "Redshift Spectrum"]
+domain: aws
+status: ok
 title: "Amazon Redshift"
-type: service
-topic: aws
 tags: ["aws"]
 created: 2026-06-09
-status: draft
-sr_due: 2026-07-02
-sr_last: 
-sr_grade: 
-sr_interval: 0
-sr_ease: 2.5
-sr_reps: 0
-sr_lapses: 0
 ---
 
 >[!Definition]
->- Redshift → **managed data warehouse (OLAP)** online _analytical processing_
+>- Redshift → **managed [[Data warehouse|data warehouse]] ([[OLTP vs OLAP|OLAP]])** online _analytical processing_
 >- kolumnowa baza danych (**columnar storage**) → szybkie analizy
 >- zapytania SQL na dużych datasetach (PB scale)
 >- **MPP (Massively Parallel Processing)**

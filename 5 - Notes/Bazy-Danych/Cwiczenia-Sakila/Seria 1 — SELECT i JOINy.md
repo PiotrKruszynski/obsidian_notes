@@ -1,18 +1,11 @@
 ---
-title: "Seria 1 — SELECT i JOINy"
 type: project
-topic: bazy-danych
+domain: bazy-danych
+status: ok
+title: "Seria 1 — SELECT i JOINy"
 tags: ["sql", "sakila", "cwiczenia", "join"]
 created: 2026-06-10
-status: draft
-źródło: "sesja LLM, Claude Fable 5"
-sr_due: 2026-07-03
-sr_last: 
-sr_grade: 
-sr_interval: 0
-sr_ease: 2.5
-sr_reps: 0
-sr_lapses: 0
+sources: ["sesja LLM, Claude Fable 5"]
 ---
 
 # Seria 1 — SELECT i JOINy

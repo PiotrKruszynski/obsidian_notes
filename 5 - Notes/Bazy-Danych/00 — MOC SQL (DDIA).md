@@ -1,10 +1,11 @@
 ---
+type: map
+aliases: ["MOC SQL (DDIA)"]
+domain: bazy-danych
+status: ok
 title: "00 — MOC SQL (DDIA)"
-type: concept
-topic: databases
 tags: ["databases"]
 created: 2026-06-09
-status: draft
 ---
 
 # 00 — MOC SQL (Kleppmann DDIA)

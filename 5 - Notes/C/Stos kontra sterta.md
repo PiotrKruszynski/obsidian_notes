@@ -1,13 +1,10 @@
 ---
+type: concept
+aliases: ["stack vs heap", "stos", "sterta"]
+domain: c
+status: ok
 tags: [c, koncepcja, fundament, pamięć]
 powiązane: ["[[Pamięć to taśma adresów]]", "[[malloc, void gwiazdka i size_t]]", "[[Rekurencja i stos wywołań]]"]
-sr_due: 2026-07-16
-sr_last: 
-sr_grade: 
-sr_interval: 0
-sr_ease: 2.5
-sr_reps: 0
-sr_lapses: 0
 ---
 
 # Stos kontra sterta

@@ -1,11 +1,8 @@
 ---
-sr_due: 2026-07-07
-sr_last: 
-sr_grade: 
-sr_interval: 0
-sr_ease: 2.5
-sr_reps: 0
-sr_lapses: 0
+type: concept
+aliases: ["MVCC", "snapshot isolation", "multi-version concurrency control"]
+domain: bazy-danych
+status: ok
 ---
 # MVCC — Snapshot Isolation
 

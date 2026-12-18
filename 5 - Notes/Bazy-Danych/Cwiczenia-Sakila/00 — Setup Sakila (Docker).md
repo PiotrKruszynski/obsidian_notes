@@ -1,11 +1,12 @@
 ---
+type: recipe
+aliases: ["Sakila", "baza Sakila", "setup Sakila"]
+domain: bazy-danych
+status: ok
 title: "Setup Sakila (Docker)"
-type: project
-topic: bazy-danych
 tags: ["sql", "sakila", "docker", "cwiczenia"]
 created: 2026-06-10
-status: done
-źródło: "sesja LLM, Claude Fable 5 + github.com/sakiladb/mysql"
+sources: ["sesja LLM, Claude Fable 5 + github.com/sakiladb/mysql"]
 ---
 
 # Setup Sakila (Docker)

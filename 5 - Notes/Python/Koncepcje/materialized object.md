@@ -1,17 +1,11 @@
 ---
-title: "materialized object"
 type: concept
-topic: python
+aliases: ["materializacja"]
+domain: python
+status: ok
+title: "materialized object"
 tags: ["python"]
 created: 2026-06-09
-status: draft
-sr_due: 2026-07-01
-sr_last: 
-sr_grade: 
-sr_interval: 0
-sr_ease: 2.5
-sr_reps: 0
-sr_lapses: 0
 ---
 
 fizyczna lista / tupla / kolekcja wyliczona 

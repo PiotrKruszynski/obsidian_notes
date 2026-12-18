@@ -1,17 +1,11 @@
 ---
-title: "lazy evaluation"
 type: concept
-topic: python
+aliases: ["leniwa ewaluacja", "leniwe obliczanie"]
+domain: python
+status: ok
+title: "lazy evaluation"
 tags: ["python"]
 created: 2026-06-09
-status: draft
-sr_due: 2026-07-10
-sr_last: 
-sr_grade: 
-sr_interval: 0
-sr_ease: 2.5
-sr_reps: 0
-sr_lapses: 0
 ---
 
 odwlekanie obliczeń do momentu jak są potrzebne.

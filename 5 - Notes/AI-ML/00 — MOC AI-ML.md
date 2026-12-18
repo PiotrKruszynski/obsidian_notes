@@ -1,10 +1,11 @@
 ---
+type: map
+aliases: ["MOC AI-ML"]
+domain: ai-ml
+status: ok
 title: "MOC AI-ML"
-type: moc
-topic: ai-ml
 tags: ["ai", "moc"]
 created: 2026-06-09
-status: draft
 ---
 
 # MOC — AI / ML

@@ -1,17 +1,11 @@
 ---
-title: "ssh tunnel"
 type: concept
-topic: networking
+aliases: ["tunel ssh", "port forwarding", "ssh -L"]
+domain: sieci
+status: ok
+title: "ssh tunnel"
 tags: ["linux", "ssh"]
 created: 2026-06-09
-status: draft
-sr_due: 2026-07-10
-sr_last: 
-sr_grade: 
-sr_interval: 0
-sr_ease: 2.5
-sr_reps: 0
-sr_lapses: 0
 ---
 
 tunel SSH przekierowuje **lokalny port → zdalny port**  

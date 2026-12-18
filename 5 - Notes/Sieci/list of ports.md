@@ -1,17 +1,11 @@
 ---
-title: "list of ports"
 type: concept
-topic: networking
+aliases: ["porty", "well-known ports", "port 22", "port 443"]
+domain: sieci
+status: ok
+title: "list of ports"
 tags: ["aws"]
 created: 2026-06-09
-status: draft
-sr_due: 2026-07-20
-sr_last: 
-sr_grade: 
-sr_interval: 0
-sr_ease: 2.5
-sr_reps: 0
-sr_lapses: 0
 ---
 
 **Important ports:**

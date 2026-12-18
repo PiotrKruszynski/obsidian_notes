@@ -1,17 +1,11 @@
 ---
-title: "network protocol"
 type: concept
-topic: networking
+aliases: ["protokół sieciowy", "TCP", "UDP", "HTTP", "OSI"]
+domain: sieci
+status: ok
+title: "network protocol"
 tags: ["networking"]
 created: 2026-06-09
-status: draft
-sr_due: 2026-07-10
-sr_last: 
-sr_grade: 
-sr_interval: 0
-sr_ease: 2.5
-sr_reps: 0
-sr_lapses: 0
 ---
 
 sposób komunikacji  i wymiany danych określający **reguły i zasady** tej komunikacji

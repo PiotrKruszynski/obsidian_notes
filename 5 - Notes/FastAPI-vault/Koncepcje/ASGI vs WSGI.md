@@ -1,13 +1,10 @@
 ---
+type: concept
+aliases: ["ASGI", "WSGI"]
+domain: fastapi
+status: ok
 tags: [python, backend, koncepcja]
 powiązane: ["[[Uvicorn]]", "[[async def vs def w FastAPI]]"]
-sr_due: 2026-07-13
-sr_last: 
-sr_grade: 
-sr_interval: 0
-sr_ease: 2.5
-sr_reps: 0
-sr_lapses: 0
 ---
 
 # ASGI vs WSGI

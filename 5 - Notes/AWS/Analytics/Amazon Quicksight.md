@@ -1,17 +1,11 @@
 ---
+type: tool
+aliases: ["QuickSight", "AWS QuickSight"]
+domain: aws
+status: seed
 title: "Amazon Quicksight"
-type: service
-topic: aws
 tags: ["aws"]
 created: 2026-06-09
-status: draft
-sr_due: 2026-07-07
-sr_last: 2026-07-06
-sr_grade: 5
-sr_interval: 1
-sr_ease: 2.6
-sr_reps: 1
-sr_lapses: 0
 ---
 
 ![[Pasted image 20260323115552.png]]

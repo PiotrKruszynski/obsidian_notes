@@ -1,15 +1,9 @@
 ---
-title: "RESTful API"
 type: concept
-topic: networking
+aliases: ["REST", "REST API"]
+domain: sieci
+status: seed
+title: "RESTful API"
 tags: ["networking"]
 created: 2026-06-09
-status: draft
-sr_due: 2026-07-04
-sr_last: 
-sr_grade: 
-sr_interval: 0
-sr_ease: 2.5
-sr_reps: 0
-sr_lapses: 0
 ---

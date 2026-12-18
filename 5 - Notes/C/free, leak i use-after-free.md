@@ -1,13 +1,10 @@
 ---
+type: concept
+aliases: ["free", "memory leak", "wyciek pamięci", "use-after-free", "valgrind"]
+domain: c
+status: ok
 tags: [c, koncepcja, pamięć, pułapka]
 powiązane: ["[[malloc, void gwiazdka i size_t]]", "[[Stos kontra sterta]]"]
-sr_due: 2026-07-05
-sr_last: 
-sr_grade: 
-sr_interval: 0
-sr_ease: 2.5
-sr_reps: 0
-sr_lapses: 0
 ---
 
 # free, leak i use-after-free

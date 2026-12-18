@@ -1,13 +1,10 @@
 ---
+type: concept
+aliases: ["write", "file descriptor", "deskryptor pliku", "fd", "stdout"]
+domain: c
+status: ok
 tags: [c, koncepcja, wyjście, syscall]
 powiązane: ["[[String i null terminator]]", "[[Arytmetyka ASCII]]"]
-sr_due: 2026-07-15
-sr_last: 
-sr_grade: 
-sr_interval: 0
-sr_ease: 2.5
-sr_reps: 0
-sr_lapses: 0
 ---
 
 # write i deskryptory plików

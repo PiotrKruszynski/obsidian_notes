@@ -1,13 +1,10 @@
 ---
+type: concept
+aliases: ["macro precedence", "nawiasy w makrach"]
+domain: c
+status: ok
 tags: [c, koncepcja, preprocesor, pułapka]
 powiązane: ["[[Makro]]", "[[Preprocesor to silnik wklejania tekstu]]"]
-sr_due: 2026-07-17
-sr_last: 
-sr_grade: 
-sr_interval: 0
-sr_ease: 2.5
-sr_reps: 0
-sr_lapses: 0
 ---
 
 # Pułapka precedencji w makrach

@@ -1,3 +1,9 @@
+---
+type: map
+aliases: ["MOC FastAPI Rekrutacja"]
+domain: projekty
+status: ok
+---
 # MOC — FastAPI Rekrutacja
 
 Punkt wejścia do vaultu. Czytaj nie liniowo — wchodź przez pytanie, które cię blokuje.

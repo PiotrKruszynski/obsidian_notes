@@ -1,13 +1,10 @@
 ---
+type: concept
+aliases: ["#ifndef", "pragma once", "strażnik nagłówka"]
+domain: c
+status: ok
 tags: [c, koncepcja, preprocesor]
 powiązane: ["[[Header file]]", "[[Preprocesor to silnik wklejania tekstu]]"]
-sr_due: 2026-07-14
-sr_last: 
-sr_grade: 
-sr_interval: 0
-sr_ease: 2.5
-sr_reps: 0
-sr_lapses: 0
 ---
 
 # Include guard

@@ -1,11 +1,8 @@
 ---
-sr_due: 2026-07-19
-sr_last: 
-sr_grade: 
-sr_interval: 0
-sr_ease: 2.5
-sr_reps: 0
-sr_lapses: 0
+type: concept
+aliases: ["LSM-Tree", "LSM", "SSTable"]
+domain: bazy-danych
+status: ok
 ---
 # LSM-Tree vs B-Tree — porównanie
 
@@ -31,7 +28,7 @@ Zapis → memtable (RAM)
 ## Dlaczego B-Tree wygrywa w SQL
 
 Relacyjne bazy (PostgreSQL, MySQL, Oracle) używają B-Tree, bo:
-- OLTP = dużo małych odczytów i zapisów mieszanych
+- [[OLTP vs OLAP|OLTP]] = dużo małych odczytów i zapisów mieszanych
 - B-Tree daje przewidywalny czas odczytu (O(log n), mała stała)
 - Łatwo robić range queries (B-Tree posortowany)
 

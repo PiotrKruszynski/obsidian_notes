@@ -1,17 +1,11 @@
 ---
-title: "hasattr()"
 type: concept
-topic: python
+aliases: ["hasattr", "getattr"]
+domain: python
+status: seed
+title: "hasattr()"
 tags: ["python"]
 created: 2026-06-09
-status: draft
-sr_due: 2026-07-18
-sr_last: 
-sr_grade: 
-sr_interval: 0
-sr_ease: 2.5
-sr_reps: 0
-sr_lapses: 0
 ---
 
 hasattr(_object_, _name_, _/_)[](https://docs.python.org/3/library/functions.html#hasattr "Link to this definition")

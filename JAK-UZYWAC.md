@@ -1,58 +1,47 @@
-# JAK UŻYWAĆ — instrukcja LLM Wiki
+# Jak używać
 
-## Setup (raz)
+Vault ma trzy części: źródła (`2 - Source Materials`, inbox `1 - Raw Notes`), wiki pisaną przez agenta (`5 - Notes`, `6 - Recepty`) i fiszki do Anki (`3 - Fiszki`). Zasady dla agenta są w `AGENTS.md`.
 
-- Otwórz folder vaultu w **VS Code Insiders**.
-- Odpal agenta w tym oknie (**Codex**, Claude Code, Copilot — agent, nie zwykły czat) — każdy wczyta `AGENTS.md` automatycznie.
-- Przed każdą sesją agenta upewnij się, że **synchronizacja chmury skończyła pracę** (inaczej konflikty plików).
+## Szukanie
 
-## Dodawanie wiedzy
+- **Znasz nazwę albo skrót:** Quick Switcher (`Cmd+O`, na iPhonie ikona na dolnym pasku). Wpisz "etl", "elt" albo "hurtownia": notatki mają aliasy PL, EN i skróty.
+- **Nie znasz nazwy:** otwórz `index.md` i szukaj w pliku. Każda notatka ma tam jedną linię z opisem.
+- **Szukasz w treści:** wyszukiwanie Obsidiana (`Cmd+Shift+F`).
+- **Pytanie przekrojowe:** agent, hasło `znajdź [pytanie]` albo `odpowiedz [pytanie]`.
 
-- Trwałe źródło (PDF, artykuł, transkrypt) → wrzuć do `2 - Source Materials/`.
-- Luźny wniosek z sesji nauki → wrzuć do `1 - Raw Notes/`.
-- Najszybciej z LLM: skopiuj odpowiedź (Cmd+C) i w terminalu `raw nazwa-pliku [model]` — funkcja zapisuje schowek do `1 - Raw Notes/` z datą i źródłem (instalacja: `6 - Commands/raw — schowek do inboxu`).
-- Potem powiedz agentowi: **„zrób ingest [plik]"**.
+## Rytm
 
-## Codzienna powtórka (SM-2)
+| Kiedy | Ty | Agent | Czas |
+|---|---|---|---|
+| Na zajęciach | screeny i luźne linijki do `1 - Raw Notes` | nic | 0 |
+| Po zajęciach | `ingest [plik]`, czytasz streszczenie, wybierasz fiszki | strona źródła, pojęcia, narzędzia, recepty, propozycje fiszek | 30-40 min |
+| Codziennie | AnkiMobile, cała kolejka | nic | 5-10 min |
+| Raz w tygodniu | `feynman [pojęcie]`: tłumaczysz bez zaglądania do notatki | pyta, zapisuje twoją odpowiedź do "Moimi słowami" | 15 min |
+| 3 tygodnie przed egzaminem | `egzamin [przedmiot]` | pytania otwarte, ocena po odpowiedzi | 2-3 x 30 min |
+| Przed rozmową | `rozmowa [temat]` | pytania z sekcji "Na rozmowie" i dopytania | 2-3 x 30 min |
+| Potrzebujesz komendy | Quick Switcher, recepta po aliasie | `znajdź` | 1 min |
+| Raz w miesiącu | akceptujesz listę poprawek | `lint` | 15 min |
 
-- W terminalu vaultu: `python3 sr.py` — otwiera po kolei zaległe notatki w Obsidian; czytasz (~30 s) i wpisujesz ocenę 0–5.
-- Skala: **5** idealnie · **4** z wahaniem · **3** ledwo · **2–0** nie pamiętam (notatka wraca na jutro).
-- Trafiła się pusta/śmieciowa notatka → **`z`** zawiesza ją na stałe (potem uzupełnij treść albo skasuj plik). `s` tylko odkłada na jutro.
-- Po przerwie (dzień, tydzień): nic nie przepada — zaległe czekają w kolejce od najstarszych. Nadrabiaj porcjami: `python3 sr.py --limit 30`.
-- Terminy liczy SM-2 (krzywa zapominania): dobre oceny wydłużają odstęp (1 → 6 → ~2× dni), wpadka zeruje licznik.
-- Powtórka z konkretnego działu: `python3 sr.py oop` (dowolny fragment ścieżki, np. `python`, `bazy`); z `--all` przelatujesz cały dział niezależnie od terminów — tryb przed egzaminem/rozmową.
-- `python3 sr.py stats` — zaległości, % wpadek, streak, prognoza tygodnia (czyli: jak nieefektywny jesteś).
-- `python3 sr.py add` — włącza do powtórek notatki dodane do vaultu ręcznie (agent inicjalizuje pola `sr_*` sam).
-- Ściąga: `sr.py` sesja · `sr.py oop` dział · `sr.py oop --all` dział bez terminów · `sr.py due [dział]` podgląd · `sr.py stats` raport · `sr.py add` nowe · `--limit N` porcja. W sesji: `0–5` ocena · `s` jutro · `z` zawieś · `o` otwórz · `q` koniec.
+## Zasady, które robią różnicę
 
-## Utrzymanie
+- Sekcję "Moimi słowami" piszesz tylko ty. Agent jej nie wypełnia.
+- Fiszka to pytanie, nie notatka. Powstaje dopiero z pojęcia, które rozumiesz.
+- Do fiszek nie idą komendy. Komendy są w receptach.
+- 4 nowe karty dziennie. Gdy sesja 3 dni z rzędu trwa ponad 10 minut, ustaw nowe karty na 0, aż wrócisz do normy.
+- Starych notatek nie przepisujesz hurtem. Notatka dostaje nowy układ wtedy, gdy jej używasz.
 
-- Co jakiś czas: **„zrób lint vaultu"**.
-- Przejrzyj raport (martwe linki, sieroty, duplikaty, sprzeczności, luki).
-- Zdecyduj, co naprawić — agent nic nie zmienia bez Twojej zgody.
+## Jednorazowa konfiguracja
 
-## Dwie role, te same pliki
+1. Mac: Anki desktop z dodatkiem AnkiConnect, konto AnkiWeb.
+2. Obsidian na Macu: wtyczka Yanki, folder `3 - Fiszki`, synchronizacja z AnkiWeb po wysłaniu kart.
+3. Anki, opcje talii: FSRS włączony, desired retention 0,90, nowe karty 4 dziennie, limit powtórek 9999.
+4. iPhone: AnkiMobile, logowanie do AnkiWeb, widżet na ekranie głównym.
+5. Vault na iPhonie: Obsidian Sync. Git zostaje na Macu jako backup, bez `git pull`.
+6. Obsidian, ustawienia: domyślne miejsce nowych notatek `1 - Raw Notes`, włączony core plugin Backlinks.
 
-- **Czytanie/myślenie** → Obsidian (graf, przeglądanie, linki).
-- **Pisanie/utrzymanie** → agent w VS Code, np. Codex (ingest, lint, nowe notatki).
+## Narzędzia w vaulcie
 
-## Szukanie wiedzy
-
-- Pamiętasz **gdzie** → Obsidian, klikasz.
-- Pamiętasz **słowo** → Obsidian: `Cmd+O` (nazwa notatki) lub `Cmd+Shift+F` (pełnotekstowo).
-- Pamiętasz tylko **sens** albo pytanie jest przekrojowe → agent: **„znajdź [pytanie]"** — odpowiada wyłącznie z notatek, podaje ścieżki; brak notatki zgłasza jako lukę.
-
-## Bezpieczeństwo
-
-- Większe zmiany akceptuj **z diffa** — agent ma obowiązek go pokazać przed zapisem.
-- Commituj po sensownych etapach („zrób commit"), żeby dało się cofnąć.
-- Plugin Obsidian Git robi auto-backupy — w razie czego `git log` i powrót do dowolnego stanu.
-
-## Hasła operacji (szczegóły w AGENTS.md)
-
-- `ingest [plik]` — rozłóż źródło/inbox na atomowe notatki, zaktualizuj istniejące, pokaż diff.
-- `lint` — raport zdrowia vaultu, bez zmian.
-- `nowa notatka [pojęcie]` — pojedyncza notatka wg zasad.
-- `znajdź [pytanie]` — szukanie tylko w notatkach, ze ścieżkami; brak = luka.
-- `odpowiedz [pytanie]` — merytoryczna odpowiedź zbudowana wyłącznie z notatek, ze źródłami na końcu; braki wskazane wprost.
-- `ćwicz [temat]` — zadania praktyczne z koncepcji, które masz; błędy wracają do notatek jako [!warning]. SQL: baza Sakila w `Bazy-Danych/Cwiczenia-Sakila/`.
+- `python3 tools/build_index.py` buduje `index.md` z frontmatter. Agent uruchamia go po każdej operacji.
+- `python3 tools/lint.py` wypisuje martwe linki, sieroty, notatki seed i braki we frontmatter.
+- `log.md` to dziennik operacji agenta.
+- Stan sprzed przebudowy z 18.12.2026: tag gita `przed-migracja`.

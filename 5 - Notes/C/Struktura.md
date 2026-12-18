@@ -1,13 +1,10 @@
 ---
+type: concept
+aliases: ["struct", "struktura w C"]
+domain: c
+status: ok
 tags: [c, koncepcja, struktury]
 powiązane: ["[[typedef]]", "[[Kropka kontra strzałka]]"]
-sr_due: 2026-07-02
-sr_last: 
-sr_grade: 
-sr_interval: 0
-sr_ease: 2.5
-sr_reps: 0
-sr_lapses: 0
 ---
 
 # Struktura

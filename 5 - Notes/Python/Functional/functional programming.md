@@ -1,17 +1,11 @@
 ---
-title: "functional programming"
 type: concept
-topic: python
+aliases: ["programowanie funkcyjne", "FP"]
+domain: python
+status: ok
+title: "functional programming"
 tags: ["python"]
 created: 2026-06-09
-status: draft
-sr_due: 2026-07-04
-sr_last: 
-sr_grade: 
-sr_interval: 0
-sr_ease: 2.5
-sr_reps: 0
-sr_lapses: 0
 ---
 
 ==oddzielenie state od funkcji==
@@ -30,7 +24,7 @@ dane to zmienne opisujące aktualny state obiektu. Każdy state to dane, ale nie
 2. [[first-class functions]]  
 3. [[higher-order functions ]] 
 4. [[composition]]  
-5. [[anonimous (lambda) Functions]]  
+5. [[lambda python|anonimous (lambda) Functions]]  
 6. [[closure]]  
 7. [[recursion]]  
 8. [[ lazy evaluation]]  

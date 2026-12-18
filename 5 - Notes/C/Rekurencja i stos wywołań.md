@@ -1,13 +1,10 @@
 ---
+type: concept
+aliases: ["call stack", "stos wywołań", "stack frame", "rekurencja w C"]
+domain: c
+status: ok
 tags: [c, koncepcja, rekurencja, pamięć]
 powiązane: ["[[Stos kontra sterta]]", "[[Arytmetyka ASCII]]"]
-sr_due: 2026-07-05
-sr_last: 
-sr_grade: 
-sr_interval: 0
-sr_ease: 2.5
-sr_reps: 0
-sr_lapses: 0
 ---
 
 # Rekurencja i stos wywołań

@@ -1,17 +1,11 @@
 ---
-title: "typing"
 type: concept
-topic: python
+aliases: ["moduł typing", "Generic", "TypeVar", "Optional", "Union"]
+domain: python
+status: ok
+title: "typing"
 tags: ["python"]
 created: 2026-06-09
-status: draft
-sr_due: 2026-07-19
-sr_last: 
-sr_grade: 
-sr_interval: 0
-sr_ease: 2.5
-sr_reps: 0
-sr_lapses: 0
 ---
 
 # **Typing w Pythonie (adnotacje typów)**

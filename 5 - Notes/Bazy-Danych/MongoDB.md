@@ -1,17 +1,11 @@
 ---
+type: tool
+aliases: ["Mongo"]
+domain: bazy-danych
+status: ok
 title: "MongoDB"
-type: concept
-topic: databases
 tags: ["databases", "nosql"]
 created: 2026-06-09
-status: draft
-sr_due: 2026-07-09
-sr_last: 
-sr_grade: 
-sr_interval: 0
-sr_ease: 2.5
-sr_reps: 0
-sr_lapses: 0
 ---
 
 # MongoDB

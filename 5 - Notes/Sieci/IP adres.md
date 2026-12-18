@@ -1,17 +1,11 @@
 ---
-title: "IP adres"
 type: concept
-topic: networking
+aliases: ["adres IP", "IP address", "IPv4", "IPv6"]
+domain: sieci
+status: ok
+title: "IP adres"
 tags: ["networking"]
 created: 2026-06-09
-status: draft
-sr_due: 2026-07-18
-sr_last: 
-sr_grade: 
-sr_interval: 0
-sr_ease: 2.5
-sr_reps: 0
-sr_lapses: 0
 ---
 
 Adres IP = adres interfejsu sieciowego, nie urządzenia

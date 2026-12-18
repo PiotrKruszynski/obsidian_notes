@@ -1,17 +1,11 @@
 ---
+type: tool
+aliases: ["Cassandra", "Apache Cassandra"]
+domain: bazy-danych
+status: ok
 title: "Cassandra database"
-type: concept
-topic: databases
 tags: ["databases"]
 created: 2026-06-09
-status: draft
-sr_due: 2026-07-07
-sr_last: 
-sr_grade: 
-sr_interval: 0
-sr_ease: 2.5
-sr_reps: 0
-sr_lapses: 0
 ---
 
 main:  #database #nosql #distributed #cassandra
@@ -38,7 +32,7 @@ Cassandra to **wide-column distributed database** zoptymalizowana pod write-heav
 
 **Nie używaj gdy:**
 
-- Potrzebujesz ad-hoc queries (OLAP → Spark, ClickHouse)
+- Potrzebujesz ad-hoc queries ([[OLTP vs OLAP|OLAP]] → Spark, ClickHouse)
 - Relacje między encjami są złożone
 - Dane muszą być silnie spójne (RDBMS)
 
@@ -316,7 +310,7 @@ Długie awarie węzła → hinty przepełniają dysk koordynatora. Po powrocie w
 
 - **Hot partition** — zły partition key (np. `date` zamiast `user_id`) → jeden węzeł pod pełnym obciążeniem
 - **Unbounded partitions** — wiersze rosną bez ograniczeń → wolne odczyty, OOM
-- **MV (Materialized Views)** — kuszące, ale mają znane bugi i performance issues; często lepiej duplikować ręcznie w aplikacji lub przez Kafka
+- **MV (Materialized Views)** — kuszące, ale mają znane bugi i performance issues; często lepiej duplikować ręcznie w aplikacji lub przez [[Apache Kafka|Kafka]]
 - **Batch statements** — w Cassandzie batch ≠ szybkość. Batch jest do atomowości (i to ograniczonej), nie do bulk insert. Duże batche → koordynator staje się bottleneckiem
 - **Zbyt niski `gc_grace_seconds`** — usunięte dane wracają (zombie data) jeśli zreplikowany węzeł wróci po dłuższej awarii i nie był objęty repair
 

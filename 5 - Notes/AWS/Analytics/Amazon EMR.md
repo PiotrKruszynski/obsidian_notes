@@ -1,23 +1,17 @@
 ---
+type: tool
+aliases: ["EMR", "Elastic MapReduce", "AWS EMR"]
+domain: aws
+status: ok
 title: "Amazon EMR"
-type: service
-topic: aws
 tags: ["aws"]
 created: 2026-06-09
-status: draft
-sr_due: 2026-07-12
-sr_last: 
-sr_grade: 
-sr_interval: 0
-sr_ease: 2.5
-sr_reps: 0
-sr_lapses: 0
 ---
 
 >[!Definition]
 >- EMR → **managed big data platform (Hadoop/Spark ecosystem)**
->- uruchamiasz frameworki: **Apache Spark, Hadoop, Hive, HBase, Presto**
->- przetwarzanie dużych datasetów (ETL, batch analytics)
+>- uruchamiasz frameworki: **Apache Spark, Hadoop, Hive, HBase, [[Trino|Presto]]**
+>- przetwarzanie dużych datasetów ([[ETL]], batch analytics)
 >- działa na **EC2 cluster** lub **serverless (EMR Serverless)**
 >- integracja z **S3 (data lake)** zamiast HDFS
 >- use case: **ETL, big data processing, ML pipelines**

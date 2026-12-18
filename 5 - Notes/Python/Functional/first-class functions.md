@@ -1,17 +1,11 @@
 ---
-title: "first-class functions"
 type: concept
-topic: python
+aliases: ["funkcje pierwszej klasy", "first class functions"]
+domain: python
+status: seed
+title: "first-class functions"
 tags: ["python"]
 created: 2026-06-09
-status: draft
-sr_due: 2026-07-15
-sr_last: 
-sr_grade: 
-sr_interval: 0
-sr_ease: 2.5
-sr_reps: 0
-sr_lapses: 0
 ---
 
 - fn są najwyższej poziomu abstrakcją (są obiektami)

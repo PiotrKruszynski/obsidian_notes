@@ -1,13 +1,10 @@
 ---
+type: concept
+aliases: ["Pydantic", "BaseModel", "walidacja danych"]
+domain: fastapi
+status: ok
 tags: [fastapi, pydantic, koncepcja]
 powiązane: ["[[response_model]]", "[[Skąd FastAPI bierze parametry]]"]
-sr_due: 2026-07-20
-sr_last: 
-sr_grade: 
-sr_interval: 0
-sr_ease: 2.5
-sr_reps: 0
-sr_lapses: 0
 ---
 
 # Model Pydantic

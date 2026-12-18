@@ -1,13 +1,10 @@
 ---
+type: concept
+aliases: ["preprocesor", "preprocessor", "#include"]
+domain: c
+status: ok
 tags: [c, koncepcja, fundament, preprocesor]
 powiązane: ["[[Potok kompilacji w C]]", "[[Makro]]", "[[Header file]]", "[[Include guard]]"]
-sr_due: 2026-07-03
-sr_last: 
-sr_grade: 
-sr_interval: 0
-sr_ease: 2.5
-sr_reps: 0
-sr_lapses: 0
 ---
 
 # Preprocesor to silnik wklejania tekstu

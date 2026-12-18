@@ -1,13 +1,10 @@
 ---
+type: concept
+aliases: ["dot vs arrow", "operator ->", "operator strzałki"]
+domain: c
+status: ok
 tags: [c, koncepcja, struktury, wskaźniki]
 powiązane: ["[[Struktura]]", "[[Wskaźnik]]"]
-sr_due: 2026-07-15
-sr_last: 
-sr_grade: 
-sr_interval: 0
-sr_ease: 2.5
-sr_reps: 0
-sr_lapses: 0
 ---
 
 # Kropka kontra strzałka

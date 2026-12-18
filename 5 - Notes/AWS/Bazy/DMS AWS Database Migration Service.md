@@ -1,17 +1,11 @@
 ---
+type: tool
+aliases: ["DMS", "AWS DMS", "Database Migration Service"]
+domain: aws
+status: ok
 title: "DMS AWS Database Migration Service"
-type: service
-topic: aws
 tags: ["aws"]
 created: 2026-06-09
-status: draft
-sr_due: 2026-07-02
-sr_last: 
-sr_grade: 
-sr_interval: 0
-sr_ease: 2.5
-sr_reps: 0
-sr_lapses: 0
 ---
 
 > [!important]
@@ -41,7 +35,7 @@ DMS kopiuje dane ze source do target, a potem dalej replikuje zmiany z logów tr
 - **DMS** → dane z bazy
 - **SCT** → schema conversion
 - **DataSync** → pliki, NFS, EFS
-- **Glue** → ETL, nie migracja
+- **Glue** → [[ETL]], nie migracja
 
 ### Exam traps
 

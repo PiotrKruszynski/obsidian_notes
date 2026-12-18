@@ -1,17 +1,11 @@
 ---
-title: "__set_name"
 type: concept
-topic: python
+aliases: ["__set_name__"]
+domain: python
+status: ok
+title: "__set_name"
 tags: ["python"]
 created: 2026-06-09
-status: draft
-sr_due: 2026-07-20
-sr_last: 
-sr_grade: 
-sr_interval: 0
-sr_ease: 2.5
-sr_reps: 0
-sr_lapses: 0
 ---
 
 jeżeli potrzebujesz __set_name to powinieneś używać deskryptora z __set_name zamist metaklasy

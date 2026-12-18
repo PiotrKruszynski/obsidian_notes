@@ -1,17 +1,11 @@
 ---
+type: tool
+aliases: ["Athena", "AWS Athena"]
+domain: aws
+status: ok
 title: "Amazon Athena"
-type: service
-topic: aws
 tags: ["aws", "big-data"]
 created: 2026-06-09
-status: draft
-sr_due: 2026-07-04
-sr_last: 
-sr_grade: 
-sr_interval: 0
-sr_ease: 2.5
-sr_reps: 0
-sr_lapses: 0
 ---
 
 >[!Definition]
@@ -19,8 +13,8 @@ sr_lapses: 0
 >- zapytania SQL bez infrastruktury (no clusters)
 >- działa bezpośrednio na danych w **S3 (data lake)**
 >- billing: **per TB scanned**
->- wspiera formaty: CSV, JSON, **Parquet, ORC (columnar)**
->- integracja z Glue Data Catalog (metadata)
+>- wspiera formaty: CSV, JSON, **[[Parquet]], ORC (columnar)**
+>- integracja z Glue [[Data catalog|Data Catalog]] (metadata)
 >- use column data for cost-savings (less scan)
 >- prefere bigger files (>128 MB) to minimize _overhead_
 >- commonly use with [[Amazon Quicksight]] for reporting
@@ -30,9 +24,9 @@ when you want to analyze data in S3 using serverless SQL -> Athena
 
 # Mental model
 `Dane leżą w S3 → Athena czyta pliki → wykonuje SQL → zwraca wynik`
-- brak ETL / load → query-in-place  
+- brak [[ETL]] / load → query-in-place  
 - koszt zależy od **ilości zeskanowanych danych**  
-- schema-on-read (definiujesz przy query)  
+- [[Schema-on-write vs Schema-on-read|schema-on-read]] (definiujesz przy query)  
 **Use case**: log analysis, ad-hoc queries, data lake analytics
 # How it works
 `S3 data → Athena query → scan files → return result → save output to S3`

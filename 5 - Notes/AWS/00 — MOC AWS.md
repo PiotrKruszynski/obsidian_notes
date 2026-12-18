@@ -1,10 +1,11 @@
 ---
+type: map
+aliases: ["MOC AWS"]
+domain: aws
+status: ok
 title: "MOC AWS"
-type: moc
-topic: aws
 tags: ["aws", "moc"]
 created: 2026-06-09
-status: draft
 ---
 
 # MOC — AWS
@@ -34,7 +35,7 @@ status: draft
 [[IAM]] · [[AWS Cognito]] · [[AWS Shield]] · [[Amazon GuardDuty]] · [[resource-based policy]]
 
 ## Analytics
-[[Amazon Glue]] · [[Amazon Athena]] · [[Amazon EMR]] · [[Amazon Quicksight]]
+[[AWS Glue]] · [[Amazon Athena]] · [[Amazon EMR]] · [[Amazon Quicksight]]
 
 ## Monitoring
 [[CloudWatch]] · [[AWS CloudTrail]] · [[AWS Config]]

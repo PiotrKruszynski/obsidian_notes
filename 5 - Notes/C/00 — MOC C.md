@@ -1,6 +1,9 @@
 ---
+type: map
+aliases: ["MOC C"]
+domain: c
+status: ok
 tags: [moc, c]
-typ: map-of-content
 ---
 
 # 00 — MOC: Język C

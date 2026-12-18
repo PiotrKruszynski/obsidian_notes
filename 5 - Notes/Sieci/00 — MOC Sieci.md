@@ -1,10 +1,11 @@
 ---
+type: map
+aliases: ["MOC Sieci"]
+domain: sieci
+status: ok
 title: "MOC Sieci"
-type: moc
-topic: networking
 tags: ["moc", "networking"]
 created: 2026-06-09
-status: draft
 ---
 
 # MOC — Sieci

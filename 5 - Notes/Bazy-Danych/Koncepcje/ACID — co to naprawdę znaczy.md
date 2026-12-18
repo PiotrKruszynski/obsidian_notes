@@ -1,11 +1,8 @@
 ---
-sr_due: 2026-07-04
-sr_last: 
-sr_grade: 
-sr_interval: 0
-sr_ease: 2.5
-sr_reps: 0
-sr_lapses: 0
+type: concept
+aliases: ["ACID", "atomicity consistency isolation durability"]
+domain: bazy-danych
+status: ok
 ---
 # ACID — co to naprawdę znaczy
 

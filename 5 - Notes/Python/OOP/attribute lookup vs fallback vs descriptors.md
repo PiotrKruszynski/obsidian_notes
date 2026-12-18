@@ -1,17 +1,11 @@
 ---
-title: "attribute lookup vs fallback vs descriptors"
 type: concept
-topic: python
+aliases: ["attribute lookup", "__getattr__", "__getattribute__"]
+domain: python
+status: ok
+title: "attribute lookup vs fallback vs descriptors"
 tags: ["python"]
 created: 2026-06-09
-status: draft
-sr_due: 2026-07-05
-sr_last: 
-sr_grade: 
-sr_interval: 0
-sr_ease: 2.5
-sr_reps: 0
-sr_lapses: 0
 ---
 
 ## **1. Attribute lookup**

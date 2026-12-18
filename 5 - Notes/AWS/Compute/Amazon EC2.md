@@ -1,17 +1,11 @@
 ---
+type: tool
+aliases: ["EC2", "Elastic Compute Cloud"]
+domain: aws
+status: ok
 title: "Amazon EC2"
-type: service
-topic: aws
 tags: ["aws"]
 created: 2026-06-09
-status: draft
-sr_due: 2026-07-18
-sr_last: 
-sr_grade: 
-sr_interval: 0
-sr_ease: 2.5
-sr_reps: 0
-sr_lapses: 0
 ---
 
 >[!important]
@@ -154,7 +148,7 @@ EC2 = **compute node + attached resources (ENI + EBS)**
 - brak współdzielenia racków między partycjami
 - use case:
   - Hadoop
-  - Kafka
+  - [[Apache Kafka|Kafka]]
 
 ---
 

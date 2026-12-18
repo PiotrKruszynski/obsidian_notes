@@ -1,11 +1,8 @@
 ---
-sr_due: 2026-07-16
-sr_last: 
-sr_grade: 
-sr_interval: 0
-sr_ease: 2.5
-sr_reps: 0
-sr_lapses: 0
+type: concept
+aliases: ["impedance mismatch", "ORM", "niedopasowanie obiektowo-relacyjne"]
+domain: bazy-danych
+status: ok
 ---
 # Impedance Mismatch — SQL a obiekty
 

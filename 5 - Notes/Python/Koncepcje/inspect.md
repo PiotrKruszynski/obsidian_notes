@@ -1,17 +1,11 @@
 ---
-title: "inspect"
 type: concept
-topic: python
+aliases: ["moduł inspect"]
+domain: python
+status: ok
+title: "inspect"
 tags: ["decorators", "introspection", "metaprogramming", "python-internals", "reflection"]
 created: 2026-06-09
-status: draft
-sr_due: 2026-07-14
-sr_last: 
-sr_grade: 
-sr_interval: 0
-sr_ease: 2.5
-sr_reps: 0
-sr_lapses: 0
 ---
 
 # inspect — introspekcja runtime w Pythonie

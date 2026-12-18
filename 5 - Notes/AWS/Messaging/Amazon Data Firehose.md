@@ -1,17 +1,11 @@
 ---
+type: tool
+aliases: ["Firehose", "Kinesis Data Firehose", "Kinesis Firehose"]
+domain: aws
+status: ok
 title: "Amazon Data Firehose"
-type: service
-topic: aws
 tags: ["aws"]
 created: 2026-06-09
-status: draft
-sr_due: 2026-07-13
-sr_last: 
-sr_grade: 
-sr_interval: 0
-sr_ease: 2.5
-sr_reps: 0
-sr_lapses: 0
 ---
 
 # AWS Kinesis Data Firehose
@@ -44,7 +38,7 @@ sr_lapses: 0
 - transform:
   - AWS Lambda (per record)
 - format conversion:
-  - JSON → **Parquet / ORC**
+  - JSON → **[[Parquet]] / ORC**
 - compression:
   - GZIP, Snappy, ZIP
 - security:

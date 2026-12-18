@@ -1,13 +1,10 @@
 ---
+type: concept
+aliases: ["ASCII", "ASCII arithmetic", "char to int"]
+domain: c
+status: ok
 tags: [c, koncepcja, stringi]
 powiązane: ["[[String i null terminator]]", "[[write i deskryptory plików]]"]
-sr_due: 2026-07-17
-sr_last: 
-sr_grade: 
-sr_interval: 0
-sr_ease: 2.5
-sr_reps: 0
-sr_lapses: 0
 ---
 
 # Arytmetyka ASCII

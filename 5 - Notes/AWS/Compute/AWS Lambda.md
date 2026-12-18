@@ -1,17 +1,11 @@
 ---
+type: tool
+aliases: ["Lambda", "funkcja Lambda", "FaaS"]
+domain: aws
+status: ok
 title: "AWS Lambda"
-type: service
-topic: aws
 tags: ["aws"]
 created: 2026-06-09
-status: draft
-sr_due: 2026-07-16
-sr_last: 
-sr_grade: 
-sr_interval: 0
-sr_ease: 2.5
-sr_reps: 0
-sr_lapses: 0
 ---
 
 # AWS Lambda
@@ -31,7 +25,7 @@ sr_lapses: 0
 - brak serwerów, brak capacity planning  
 - state trzymasz poza (S3, DynamoDB)  
 
-**Use case**: API backend, ETL, automation, event processing
+**Use case**: API backend, [[ETL]], automation, event processing
 # Core features
 - runtime: Python, Node.js, Java, Go, .NET, custom
 - scaling:

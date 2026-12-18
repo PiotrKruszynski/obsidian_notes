@@ -1,17 +1,11 @@
 ---
-title: "TDD"
 type: concept
-topic: testing
+aliases: ["Test-Driven Development", "red green refactor"]
+domain: testy
+status: ok
+title: "TDD"
 tags: ["methodology", "pytest", "refactoring", "testing"]
 created: 2026-06-09
-status: draft
-sr_due: 2026-07-11
-sr_last: 
-sr_grade: 
-sr_interval: 0
-sr_ease: 2.5
-sr_reps: 0
-sr_lapses: 0
 ---
 
 Polega na wymuszeniu u programisty postępowania wg kroków:

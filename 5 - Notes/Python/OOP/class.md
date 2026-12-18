@@ -1,17 +1,11 @@
 ---
-title: "class"
 type: concept
-topic: python
+aliases: ["klasa"]
+domain: python
+status: ok
+title: "class"
 tags: ["data-model", "descriptors", "metaclass", "namespaces", "oop", "python", "typing"]
 created: 2026-06-09
-status: draft
-sr_due: 2026-07-11
-sr_last: 
-sr_grade: 
-sr_interval: 0
-sr_ease: 2.5
-sr_reps: 0
-sr_lapses: 0
 ---
 
 class = [[namespace]] (schema)
@@ -98,7 +92,7 @@ powstaje klasa NameFour
 Najważniejsze metody na klasach i obiektach:
 	[[__dir__]]
 	[[__vars__]]
-	[[__mro__]]
+	[[method resolution order|__mro__]]
 
 a teraz jeszcze raz na poważnie:
 ```python

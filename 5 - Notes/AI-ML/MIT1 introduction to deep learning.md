@@ -1,17 +1,11 @@
 ---
-title: "MIT1 introduction to deep learning"
 type: concept
-topic: ai-ml
+aliases: ["deep learning", "wprowadzenie do deep learning"]
+domain: ai-ml
+status: ok
+title: "MIT1 introduction to deep learning"
 tags: ["ai"]
 created: 2026-06-09
-status: draft
-sr_due: 2026-07-15
-sr_last: 
-sr_grade: 
-sr_interval: 0
-sr_ease: 2.5
-sr_reps: 0
-sr_lapses: 0
 ---
 
 iloczyn kropkowy

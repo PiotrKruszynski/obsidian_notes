@@ -1,10 +1,11 @@
 ---
+type: map
+aliases: ["MOC Testy"]
+domain: testy
+status: ok
 title: "MOC Testy"
-type: moc
-topic: testing
 tags: ["moc", "testing"]
 created: 2026-06-09
-status: draft
 ---
 
 # MOC — Testy

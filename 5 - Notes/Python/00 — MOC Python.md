@@ -1,10 +1,11 @@
 ---
+type: map
+aliases: ["MOC Python"]
+domain: python
+status: ok
 title: "MOC Python"
-type: moc
-topic: python
 tags: ["moc", "python"]
 created: 2026-06-09
-status: draft
 ---
 
 # MOC — Python

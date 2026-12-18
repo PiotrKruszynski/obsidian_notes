@@ -1,24 +1,18 @@
 ---
+type: tool
+aliases: ["Lake Formation"]
+domain: aws
+status: ok
 title: "AWS Lake Formation"
-type: service
-topic: aws
 tags: ["big-data"]
 created: 2026-06-09
-status: draft
-sr_due: 2026-07-15
-sr_last: 
-sr_grade: 
-sr_interval: 0
-sr_ease: 2.5
-sr_reps: 0
-sr_lapses: 0
 ---
 
 # AWS Lake Formation + Data Lake
 
 >[!Definition]
 >- **Data Lake** → centralne repo danych (**S3**) w raw form (structured + semi + unstructured)
->- **schema-on-read** (interpretujesz dane przy zapytaniu, nie przy zapisie)
+>- **[[Schema-on-write vs Schema-on-read|schema-on-read]]** (interpretujesz dane przy zapytaniu, nie przy zapisie)
 >- **Lake Formation** → service do **governance + security + setup data lake**
 >- centralne zarządzanie dostępem (fine-grained: DB/table/column/row)
 >- integruje się z: **Glue, Athena, Redshift, EMR**
@@ -35,7 +29,7 @@ Dane trafiają do S3 → Glue tworzy metadata → Lake Formation kontroluje dost
 # Core features
 - Data Lake (concept):
   - storage: **S3**
-  - format: raw + Parquet/ORC
+  - format: raw + [[Parquet]]/ORC
   - cheap + scalable
 - Lake Formation:
   - central permissions (table/column/row-level)
