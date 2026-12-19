@@ -23,3 +23,7 @@ Dziennik operacji agenta. Tylko dopisywanie, najnowsze wpisy na dole. Nagłówek
 - Nieprzeczytane: 8 prezentacji Studium przypadku, część prezentacji Cassandry i MongoDB, treść notatników ML i Spark, zrzuty ekranu w notatkach z CBD, `AWS Academy.pdf`. Szczegóły w sekcjach "Do zrobienia" stron źródeł.
 - Fiszek nie utworzono: powstają dopiero z pojęć z wypełnioną sekcją "Moimi słowami".
 - `tools/build_index.py`: pole `raw` strony źródła może być listą.
+
+## [2026-12-19] schemat | AGENTS.md
+- Dopisane trzy ustalenia z ingest PW Big Data: z maszyny linuksowej agent nie commituje (commit robi wtyczka Obsidian Git na Macu); duże zbiory binarne zostają poza vaultem, strona źródła na przedmiot podaje ścieżkę w `raw`; notatki narzędzi z tagiem `pw-bigdata` mają układ pod pytanie egzaminacyjne.
+- Skill `second-brain-notes` zaktualizowany do tego schematu.

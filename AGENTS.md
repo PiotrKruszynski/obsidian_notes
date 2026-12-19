@@ -31,7 +31,7 @@ Three layers:
 | `3 - Fiszki/` | One file = one Anki card (synced by Yanki). Subfolder = deck: `PW-BigData`, `Rozmowa-DE`, `C-42`. Only card files live here, no README. |
 | `4 - Templates/` | Templates: Concept, Tool, Recipe, Source, Map, Card, Project. |
 | `5 - Notes/` | The wiki, one folder per domain. `Data-Engineering/` holds cross-cutting data concepts (ETL, data lake, Kafka), `AWS/` holds services. |
-| `5 - Notes/Źródła-streszczenia/` | One `type: source` page per ingested source. |
+| `5 - Notes/Źródła-streszczenia/` | One `type: source` page per ingested source. Course materials kept outside the vault get one page per subject. |
 | `6 - Recepty/` | How-to notes: commands, configuration, step lists. |
 | `7 - Assets/` | Images and attachments. |
 | `tools/` | `build_index.py`, `lint.py`. |
@@ -52,6 +52,8 @@ A folder is only a shelf. Notes are found through aliases, `index.md` and search
 Cards are not notes, see "Flashcards".
 
 Granularity: one concept that can be explained in 1-2 minutes at an interview is one note. ETL and ELT are one note with a comparison table, "Extract" does not get its own. There is no line limit and prose is allowed. What every note keeps: the `> [!summary] W jednym zdaniu` callout at the top, so it can be skimmed in 30 seconds.
+
+Tool notes tagged `pw-bigdata` follow the shape of the exam question ("Czym jest, do czego służy i jak działa X?"): sections `Czym jest`, `Do czego służy`, `Jak działa`, `Atrybuty jakości`, `Porównania`. Other tool notes use the Tool template.
 
 Old notes are migrated lazily: a note is reshaped to its template only when it is used (a search lands on it, an ingest touches it, interview prep needs it). Notes above 120 lines are split into tool + recipe the first time an ingest touches them.
 
@@ -74,7 +76,7 @@ updated: 2026-12-18
 - `sources` is mandatory for every new or changed note. Knowledge from an LLM session is marked `"sesja LLM, <model>"`, always with the model name. Do not guess the provenance of old notes. A claim without a source gets a `> [!question] Niezweryfikowane` callout.
 - `status`: `seed` = stub to be filled at ingest, `ok` = usable, `zweryfikowane` = Piotr checked it against a source. Only Piotr sets `zweryfikowane`.
 - File names: the term a recruiter or the documentation would use, usually English (`ETL`, `Data warehouse`). Polish equivalents go to `aliases`. Recipes are named in Polish and start with a verb (`Uruchom job AWS Glue z CLI`). File names are unique across the vault.
-- Tool notes may add `vendor`, `kategoria` and `realizuje: ["[[ETL]]"]`. Source pages add `raw: "[[file name]]"`.
+- Tool notes may add `vendor`, `kategoria` and `realizuje: ["[[ETL]]"]`. Source pages add `raw`: a link to the source file (`"[[file name]]"`), a path outside the vault, or a list of both.
 
 ## One canonical note per concept
 
@@ -102,7 +104,7 @@ After every operation that changes the wiki: run `python3 tools/build_index.py` 
 
 ### `ingest [plik]`
 
-1. If the file is not yet in `2 - Source Materials/`, move it there unchanged (lectures: `PW Big Data/RRRR-MM-DD temat.md`).
+1. If the file is not yet in `2 - Source Materials/`, move it there unchanged (lectures: `PW Big Data/RRRR-MM-DD temat.md`). Exception: large binary sets (course PDFs, archives, notebooks) are not copied into the vault. The PW Big Data materials stay in `~/projects/big-data-pw`; the source page puts that path in `raw` and names the files it summarises.
 2. Read the text first, then the embedded images one by one.
 3. Write a `type: source` page in `5 - Notes/Źródła-streszczenia/`: what the session covered (5 bullets), new concepts (links), "Co mówi prowadzący inaczej niż wiki" (contradictions; for the exam the lecturer's version wins), to-do (labs, deadlines).
 4. Create or update concept and tool pages, fill the `seed` pages the source covers, move commands and lab instructions into recipes.
@@ -146,5 +148,5 @@ Run `python3 tools/lint.py`, then check what a script cannot: terms mentioned in
 - The agent changes wiki notes on its own and logs it. A diff for approval is required only for notes with `moje_slowami: true` or `status: zweryfikowane`, and for deleting any file.
 - Never change `2 - Source Materials/`, `Clippings/` or `1 - Raw Notes/` without a command (the move at ingest is the command).
 - Never touch `## Moimi słowami`.
-- Git is a backup only: commit after a finished stage, push if a remote is configured. Never run `git pull` or rebase in this folder. Do not change the Obsidian Git plugin config.
+- Git is a backup only: commit after a finished stage, push if a remote is configured. An agent working through a Linux VM mounted on the Mac does not commit: git there sees files whose names macOS stores in decomposed Unicode (NFD) as untracked. In that setup the commit is left to the Obsidian Git plugin on the Mac. Never run `git pull` or rebase in this folder. Do not change the Obsidian Git plugin config.
 - Do not run an ingest while Piotr is editing the same notes on the phone.
