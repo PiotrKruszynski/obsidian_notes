@@ -4,8 +4,8 @@ aliases: ["Kinesis", "KDS", "Amazon Kinesis", "AWS Kinesis", "shard", "Kinesis D
 domain: aws
 tags: ["aws", "pw-bigdata", "saa-c03"]
 status: ok
-sources: ["sesja LLM, Claude Fable 5.2", "[[PW Projektowanie rozwiązań Big Data]]"]
-updated: 2026-12-18
+sources: ["sesja LLM, Claude Fable 5.2", "[[PW Projektowanie rozwiązań Big Data]]", "sesja LLM, Claude Opus 5.5"]
+updated: 2026-12-19
 created: 2026-06-09
 ---
 # Kinesis Data Streams
@@ -22,6 +22,7 @@ created: 2026-06-09
 - **Strumień** składa się z **shardów**. Rekord ma klucz partycjonowania, numer sekwencyjny i dane. Hash klucza wybiera shard, więc rekordy z tym samym kluczem zachowują kolejność.
 - **Przepustowość sharda:** zapis 1 MB/s lub 1000 rekordów/s, odczyt 2 MB/s. Skaluje się liczbą shardów (tryb provisioned) albo automatycznie (on-demand).
 - **Retencja:** domyślnie 24 h, maksymalnie 365 dni. Dane są replikowane w trzech strefach dostępności.
+- **Pozycja startowa odbiorcy:** `LATEST` czyta tylko rekordy zapisane po starcie odbiorcy, `TRIM_HORIZON` od najstarszego rekordu w retencji, `AT_TIMESTAMP` od wskazanej chwili. W labie Flink czyta od `LATEST`, więc musi wystartować przed producentem.
 - **Producenci:** SDK (`put_record`), biblioteka KPL, agent. **Odbiorcy:** aplikacje KCL (postęp zapisują w DynamoDB), [[AWS Lambda]], Firehose, Flink.
 
 **Atrybuty jakości.** Skalowanie horyzontalne przez shardy, wysoka dostępność i replikacja w trzech strefach, niskie opóźnienia (poniżej sekundy), możliwość ponownego odczytu w granicach retencji.

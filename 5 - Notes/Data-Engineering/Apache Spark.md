@@ -4,8 +4,8 @@ aliases: ["Spark", "PySpark", "RDD", "Spark DataFrame", "Structured Streaming", 
 domain: data-engineering
 tags: ["pw-bigdata"]
 status: ok
-sources: ["[[PW HBD Apache Spark]]", "[[PW Wprowadzenie do technologii Big Data]]", "[[PW HBD Apache Hadoop 1]]", "sesja LLM, Claude Fable 5.2"]
-updated: 2026-12-18
+sources: ["[[PW HBD Apache Spark]]", "[[PW Wprowadzenie do technologii Big Data]]", "[[PW HBD Apache Hadoop 1]]", "sesja LLM, Claude Fable 5.2", "sesja LLM, Claude Opus 5.5"]
+updated: 2026-12-19
 ---
 # Apache Spark
 
@@ -26,7 +26,7 @@ updated: 2026-12-18
 - **Cluster manager:** przydziela zasoby. Opcje: [[YARN]], Kubernetes, Mesos, standalone.
 - **Leniwe wykonanie:** transformacje (map, filter, join) tylko budują graf DAG (lineage). Dopiero akcja (count, collect, save) uruchamia obliczenia.
 - **Job, stage, task:** akcja tworzy job, granice stage wyznacza shuffle, a każdy stage to taski, po jednym na partycję.
-- **Shuffle:** redystrybucja danych między partycjami, najdroższa operacja. Wywołują ją repartition, coalesce, agregacje i join (zależności szerokie).
+- **Shuffle:** redystrybucja danych między partycjami, najdroższa operacja. Wywołują ją repartition, agregacje i join (zależności szerokie). coalesce tylko zmniejsza liczbę partycji, sklejając istniejące, więc domyślnie shuffle'a nie robi (zależność wąska).
 - **Pamięć:** cache i persist trzymają wynik w pamięci lub na dysku (MEMORY_ONLY, MEMORY_AND_DISK, DISK_ONLY).
 - **Odporność:** utraconą partycję Spark odtwarza z lineage.
 - **PySpark:** kod Pythona steruje JVM przez Py4J, a na executorach działają procesy Pythona.

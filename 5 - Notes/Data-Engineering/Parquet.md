@@ -4,9 +4,9 @@ aliases: ["Apache Parquet", "format kolumnowy", "columnar format", "columnar sto
 domain: data-engineering
 tags: ["pw-bigdata", "rozmowa-de"]
 status: ok
-sources: ["sesja LLM, Claude Fable 5.2", "[[PW Projektowanie rozwiązań Big Data]]", "[[2026-04-19 big data]]"]
+sources: ["sesja LLM, Claude Fable 5.2", "[[PW Projektowanie rozwiązań Big Data]]", "[[2026-04-19 big data]]", "sesja LLM, Claude Opus 5.5"]
 moje_slowami: false
-updated: 2026-12-18
+updated: 2026-12-19
 ---
 # Parquet
 
@@ -33,6 +33,9 @@ Wszystkie pary z egzaminu (JSON, XML, CSV kontra Parquet, ORC, Avro): [[Data fil
 
 ## Recepty
 - [[Skonwertuj JSON do Parquet w AWS Glue]]
+
+> [!warning] Za drobne partycje
+> Partycjonowanie po kolumnie o wielu wartościach (np. dzienna data przy małym zbiorze) daje tysiące małych plików. Każdy plik to osobne otwarcie i odczyt metadanych, więc zapytania zwalniają; wtedy partycjonuje się rzadziej (rok, miesiąc) albo scala pliki (compaction).
 
 ## Źródła
 - [[PW Projektowanie rozwiązań Big Data]], [[2026-04-19 big data]]

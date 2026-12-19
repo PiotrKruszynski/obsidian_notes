@@ -5,7 +5,7 @@ domain: recepty
 tags: ["pw-bigdata"]
 status: ok
 sources: ["[[PW Projektowanie rozwiązań Big Data]]"]
-updated: 2026-12-18
+updated: 2026-12-19
 narzedzie: Kinesis Data Streams
 przetestowane: 
 ---
@@ -45,4 +45,4 @@ zip -r SlidingWindows.zip SlidingWindows   # wgraj zip do bucketu
 - Flink Dashboard: job w statusie `Running`.
 - `Data viewer` strumienia `suspicious_activity`: pojawiają się wykryte zdarzenia.
 
-Pojęcia: [[Kinesis Data Streams]], [[AWS Lambda]], [[Batch vs stream processing]], [[Egzamin PW - pytania problemowe]].
+Pojęcia: [[Stream windowing]], [[Kinesis Data Streams]], [[AWS Lambda]], [[Batch vs stream processing]], [[Egzamin PW - pytania problemowe]].

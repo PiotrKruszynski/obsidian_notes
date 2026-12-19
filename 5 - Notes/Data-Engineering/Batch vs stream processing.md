@@ -6,7 +6,7 @@ tags: ["pw-bigdata", "rozmowa-de"]
 status: ok
 sources: ["[[PW Wprowadzenie do technologii Big Data]]", "[[PW Projektowanie rozwiązań Big Data]]", "[[PW HBD Apache Spark]]", "sesja LLM, Claude Fable 5.2"]
 moje_slowami: false
-updated: 2026-12-18
+updated: 2026-12-19
 ---
 # Batch vs stream processing
 
@@ -45,7 +45,7 @@ updated: 2026-12-18
 ## Na egzaminie
 - Opisz i porównaj przetwarzanie wsadowe i strumieniowe.
 - Atrybuty jakości procesowania wsadowego. Atrybuty jakości procesowania strumieniowego.
-- Zobacz też [[Quality attributes of Big Data systems]] i [[Lambda vs Kappa architecture]].
+- Zobacz też [[Quality attributes of Big Data systems]] i [[Lambda vs Kappa architecture]]. Okna w strumieniach: [[Stream windowing]].
 
 ## Źródła
 - [[PW Wprowadzenie do technologii Big Data]], [[PW Projektowanie rozwiązań Big Data]], [[PW HBD Apache Spark]]

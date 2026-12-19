@@ -1,7 +1,7 @@
 # Index
 
-Plik generowany przez `tools/build_index.py` (2026-12-18). Nie edytuj ręcznie.
-Notatek: 499. Linia: nazwa (aliasy) - typ - opis. Dopisek `seed` oznacza notatkę do uzupełnienia.
+Plik generowany przez `tools/build_index.py` (2026-12-19). Nie edytuj ręcznie.
+Notatek: 500. Linia: nazwa (aliasy) - typ - opis. Dopisek `seed` oznacza notatkę do uzupełnienia.
 
 Działy: [[#root]] · [[#ai-ml]] · [[#algorytmy]] · [[#aws]] · [[#bazy-danych]] · [[#c]] · [[#data-engineering]] · [[#docker]] · [[#fastapi]] · [[#projekty]] · [[#python]] · [[#recepty]] · [[#sieci]] · [[#testy]] · [[#zrodla]]
 
@@ -253,6 +253,7 @@ Działy: [[#root]] · [[#ai-ml]] · [[#algorytmy]] · [[#aws]] · [[#bazy-danych
 - [[Parquet]] (Apache Parquet, format kolumnowy, columnar format, columnar storage) - concept - Otwarty, binarny, kolumnowy format plików: wartości jednej kolumny leżą obok siebie, więc zapytanie analityczne czyta... · pw-bigdata, rozmowa-de
 - [[Quality attributes of Big Data systems]] (atrybuty jakości, atrybuty jakości systemów Big Data, skalowanie horyzontalne, wysoka dostępność) - concept - Sześć cech, którymi opisuje się wymagania niefunkcjonalne platformy danych: skalowanie horyzontalne, wysoka dostępność,... · pw-bigdata, rozmowa-de
 - [[Schema-on-write vs Schema-on-read]] (schema-on-read, schema-on-write, schema on read, schemat przy odczycie) - concept - Schema-on-write wymusza schemat w chwili zapisu (baza relacyjna, hurtownia), a schema-on-read zapisuje dane tak, jak... · pw-bigdata, rozmowa-de
+- [[Stream windowing]] (okna czasowe, okno przesuwne, okno stałe, sliding window) - concept - Strumień nie ma końca, więc agregacje (liczniki, średnie) liczy się w oknach czasowych: stałych (tumbling), przesuwnych... · pw-bigdata, rozmowa-de
 - [[Apache Airflow]] (Airflow, DAG, orkiestracja, orkiestrator) - tool - Platforma do orkiestracji: potoki danych definiuje się w Pythonie jako grafy zadań (DAG), a Airflow uruchamia je wg... · pw-bigdata, rozmowa-de
 - [[Apache Hadoop]] (Hadoop, ekosystem Hadoop, Hadoop vs RDBMS) - tool - Otwarty framework do rozproszonego składowania (HDFS) i wsadowego przetwarzania (MapReduce na YARN) dużych zbiorów... · pw-bigdata
 - [[Apache HBase]] (HBase, Hadoop database, RegionServer, HMaster) - tool - Rozproszona baza NoSQL typu wide-column zbudowana na HDFS i wzorowana na Google Bigtable: daje szybki losowy odczyt i... · pw-bigdata, rozmowa-de
