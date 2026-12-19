@@ -27,3 +27,9 @@ Dziennik operacji agenta. Tylko dopisywanie, najnowsze wpisy na dole. Nagłówek
 ## [2026-12-19] schemat | AGENTS.md
 - Dopisane trzy ustalenia z ingest PW Big Data: z maszyny linuksowej agent nie commituje (commit robi wtyczka Obsidian Git na Macu); duże zbiory binarne zostają poza vaultem, strona źródła na przedmiot podaje ścieżkę w `raw`; notatki narzędzi z tagiem `pw-bigdata` mają układ pod pytanie egzaminacyjne.
 - Skill `second-brain-notes` zaktualizowany do tego schematu.
+
+## [2026-12-19] fiszki | PW Projektowanie rozwiązań Big Data, projekt grupowy
+- 20 kart w `3 - Fiszki/PW-BigData/` pod omówienie projektu na zjeździe 19-20.12 (recenzje IMDb: Glue, Athena, EMR, Kinesis, Flink). Na prośbę Piotra, bez wcześniejszego `feynman`.
+- Źródła kart: skrypty labów z repozytorium prowadzącego i diagramy `dokumentacja/architektura.png` oraz `okno-przesuwne.png` z `~/projects/big-data-pw`.
+- Nowa notatka [[Stream windowing]]: okna tumbling, sliding, session, event time, watermark.
+- Poprawki: [[Apache Spark]] (coalesce domyślnie nie robi shuffle'a), [[Kinesis Data Streams]] (pozycja startowa odbiorcy), [[Parquet]] (problem małych plików).
