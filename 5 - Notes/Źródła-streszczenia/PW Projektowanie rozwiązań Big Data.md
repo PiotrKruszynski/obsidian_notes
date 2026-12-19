@@ -29,7 +29,7 @@ Prowadzący: Damian Warszawski. Pliki: prezentacja `projektowanie-rozwiązań-bi
 
 ## Co mówi prowadzący inaczej niż wiki
 - HDFS nazywa magazynem blokowym i zestawia z S3 jako magazynem obiektowym. Tak jest to ujęte w [[Block vs file vs object storage]].
-- W stosie technologicznym projektu jest "Kinesis Data Analytics". Usługa nazywa się dziś Amazon Managed Service for Apache Flink i pod tą nazwą występuje w labie.
+- [ ] W stosie technologicznym projektu jest "Kinesis Data Analytics". Usługa nazywa się dziś Amazon Managed Service for Apache Flink i pod tą nazwą występuje w labie.
 
 ## Do zrobienia
 - Projekt grupowy (2-3 osoby albo indywidualnie): proces ETL lub ELT wsadowy i strumieniowy na AWS, dokumentacja 2-5 stron z diagramem komponentów, opisem transformacji, metryk i wizualizacji, numer konta AWS. Akceptacja projektu jest warunkiem podejścia do egzaminu ustnego.
