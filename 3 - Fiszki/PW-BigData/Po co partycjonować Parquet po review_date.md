@@ -1,3 +1,7 @@
+---
+noteId: 1797692515602
+---
+
 Po co job Glue zapisuje Parquet z partycjonowaniem po `review_date`?
 
 ---

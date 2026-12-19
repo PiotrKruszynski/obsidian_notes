@@ -1,3 +1,7 @@
+---
+noteId: 1797692514850
+---
+
 Co Athena bierze z Glue Data Catalog, gdy odpytuje tabelę `student.reviews`?
 
 ---

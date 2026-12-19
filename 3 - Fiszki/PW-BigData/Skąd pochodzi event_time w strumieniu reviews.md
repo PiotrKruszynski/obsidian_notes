@@ -1,3 +1,7 @@
+---
+noteId: 1797692515752
+---
+
 Skąd pochodzi `event_time`, po którym liczone są okna w strumieniu `reviews`?
 
 ---

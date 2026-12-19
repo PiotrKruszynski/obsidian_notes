@@ -1,3 +1,7 @@
+---
+noteId: 1797692515098
+---
+
 Dlaczego aplikacja Flink musi działać, zanim Lambda `reviewProducer` zacznie wysyłać recenzje?
 
 ---

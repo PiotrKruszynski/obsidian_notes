@@ -1,3 +1,7 @@
+---
+noteId: 1797692514897
+---
+
 Co dają statystyki kolumn wygenerowane w Athenie dla tabeli `reviews`?
 
 ---

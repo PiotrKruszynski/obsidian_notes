@@ -1,3 +1,7 @@
+---
+noteId: 1797692515350
+---
+
 Co zmienić w ścieżce strumieniowej, gdy recenzji będzie 100 razy więcej?
 
 ---

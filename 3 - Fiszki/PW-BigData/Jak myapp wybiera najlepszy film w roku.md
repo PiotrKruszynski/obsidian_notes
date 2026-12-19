@@ -1,3 +1,7 @@
+---
+noteId: 1797692515301
+---
+
 Jak `myapp.py` wybiera najlepszy film w każdym roku?
 
 ---

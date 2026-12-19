@@ -1,3 +1,7 @@
+---
+noteId: 1797692515199
+---
+
 Dlaczego okna liczy Managed Flink, a nie druga Lambda czytająca strumień `reviews`?
 
 ---

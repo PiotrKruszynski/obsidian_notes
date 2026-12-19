@@ -1,3 +1,7 @@
+---
+noteId: 1797692515250
+---
+
 Dlaczego do wykrywania podejrzanych recenzentów użyliśmy okna przesuwnego, a nie stałego?
 
 ---

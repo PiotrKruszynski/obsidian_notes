@@ -1,3 +1,7 @@
+---
+noteId: 1797692515801
+---
+
 Czym w waszym projekcie wymaganie funkcjonalne różni się od atrybutu jakości?
 
 ---

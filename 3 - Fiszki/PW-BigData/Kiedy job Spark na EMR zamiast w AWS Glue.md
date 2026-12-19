@@ -1,3 +1,7 @@
+---
+noteId: 1797692515451
+---
+
 Kiedy uruchomić job Spark na EMR zamiast w AWS Glue?
 
 ---

@@ -1,3 +1,7 @@
+---
+noteId: 1797692515400
+---
+
 Jaki `PartitionKey` ustawić w `reviewProducer`, żeby recenzje jednego recenzenta zachowały kolejność?
 
 ---

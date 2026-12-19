@@ -1,3 +1,7 @@
+---
+noteId: 1797692515501
+---
+
 Po co `coalesce(1)` przed zapisem `results.json` i jaki ma koszt?
 
 ---

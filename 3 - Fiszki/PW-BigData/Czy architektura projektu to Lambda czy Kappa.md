@@ -1,3 +1,7 @@
+---
+noteId: 1797692514998
+---
+
 Czy architektura waszego projektu to Lambda czy Kappa?
 
 ---

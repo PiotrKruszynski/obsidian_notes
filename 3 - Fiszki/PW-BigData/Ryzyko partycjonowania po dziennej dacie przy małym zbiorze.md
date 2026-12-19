@@ -1,3 +1,7 @@
+---
+noteId: 1797692515702
+---
+
 Jakie ryzyko niesie partycjonowanie po dziennej dacie przy małym zbiorze danych?
 
 ---

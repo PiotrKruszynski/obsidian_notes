@@ -1,3 +1,7 @@
+---
+noteId: 1797692515049
+---
+
 Dlaczego to samo zapytanie w Athenie kosztuje mniej na Parquet niż na JSON?
 
 ---
