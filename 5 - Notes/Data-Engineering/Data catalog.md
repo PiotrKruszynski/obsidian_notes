@@ -14,7 +14,7 @@ updated: 2026-12-18
 > Centralny spis metadanych: jakie zbiory i tabele istnieją, jaki mają schemat, gdzie leżą, skąd pochodzą i kto za nie odpowiada; z katalogu korzystają silniki zapytań i ludzie szukający danych.
 
 ## Moimi słowami
-zbior metadanych
+katalog z metadanymi, element AWS Glue, metadane potrzebne są przy ELT, dzięki nim ATHENA nie musi pobierać danych rzeczywistych
 
 ## Co zawiera
 - Metadane techniczne (schemat, format, lokalizacja, partycje, statystyki), biznesowe (opis, właściciel) i pochodzenie danych ([[Data lineage]]).
