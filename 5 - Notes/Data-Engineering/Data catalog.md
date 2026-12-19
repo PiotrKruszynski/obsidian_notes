@@ -14,7 +14,7 @@ updated: 2026-12-18
 > Centralny spis metadanych: jakie zbiory i tabele istnieją, jaki mają schemat, gdzie leżą, skąd pochodzą i kto za nie odpowiada; z katalogu korzystają silniki zapytań i ludzie szukający danych.
 
 ## Moimi słowami
-<!-- pisze tylko Piotr; agent tej sekcji nie wypełnia ani nie poprawia -->
+zbior metadanych
 
 ## Co zawiera
 - Metadane techniczne (schemat, format, lokalizacja, partycje, statystyki), biznesowe (opis, właściciel) i pochodzenie danych ([[Data lineage]]).
